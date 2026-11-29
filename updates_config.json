@@ -1,12 +1,12 @@
 {
-  "version": "1.3.147",
-  "latestVersion": "1.3.147",
-  "patchFileName": "patch-1.3.147.zip",
-  "releaseNotes": "Official Release v1.3.147:\n- AUTOMATIC OPEN BOTTLE SCALE CALCULATION: When weighing an open bottle on Torrey scale, the system immediately subtracts tare, calculates net fluid ounces, and writes the calculated value directly into the 'Total Open Ounces' and 'Open Bottles Count' fields, updating unified stock in real time.\n- ADMIN SETTINGS SAVE STABILITY FIX: Resolved reference crash when saving system configuration in Options; save button now cleanly transitions to '¡GUARDADO! / SAVED!' with full exception resilience and zero freezing.\n- INACTIVITY AUTO-LOCK & CLEAN STATE RESET: When terminal locks after inactivity timeout, all open manager modals, forms, and alcohol edit views cleanly close and reset to zero ('en cero') so the next login begins fresh at root without half-filled forms.\n- SCREEN TIMEOUT & AUTO-LOCK CONFIGURATION: Full support for customizable inactivity sleep timers (30s, 1m, 2m) and auto-lock toggles.\n- TAX & SURCHARGE CONTROLS: Seamless synchronization of default sales tax, card surcharge percentage, and dual-pricing bills across all stations.",
+  "version": "1.3.148",
+  "latestVersion": "1.3.148",
+  "patchFileName": "patch-1.3.148.zip",
+  "releaseNotes": "Official Release v1.3.148:\n- 1:1 MIRROR VIEW INVENTORY CLONE: Resolved empty subcategory filtering so products (Bud Light, Michelob Ultra, Remy Martin VSOP, Whiskeys, Vodkas, etc.) appear in their exact corresponding departments and subcategories identically to the sales register. Buckets are strictly isolated from single beers.\n- MOBILE SEAT CAPACITY SYNCHRONIZATION: Fixed mobile licensing count so 3 available seats (1 free base device + 2 contracted add-on devices) are displayed in Manager Panel -> Mobile Devices -> Sync, allowing all 3 mobile waitress tablets to connect simultaneously.\n- COMANDA BOTTOM BUTTONS CONFIGURATION: Added user-controllable toggles in Options -> Business Profile for comanda footer action buttons, allowing the orange Delivery Hub button [Delivery (0)] to be turned on or off easily.\n- MOBILE TABLET PAYMENT PROTECTION: Enhanced tablet security by disabling Cash payment on mobile waitress tablets while keeping Card payment active, preventing cash shrinkage.\n- ALCOHOL & BOTTLE CONTROL ENLARGED VIEW & 9 ALIGNED COLUMNS: Enlarged the Alcohol Control view for better visibility and aligned all 9 table headers (Barcode, Product, Bottle Weight Full/Tare, Current Stock, Available Shots, Shift Start, Sold in POS, Expected, Actions) with zero label offset.",
   "mandatory": true,
-  "releaseDate": "2026-11-29T00:14:00.682Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.147/Impossible_POS_Setup_v1.3.147.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.147.zip",
-  "installerSize": 318695602,
-  "patchSize": 31625917
+  "releaseDate": "2026-11-29T00:40:28.910Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.148/Impossible_POS_Setup_v1.3.148.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.148.zip",
+  "installerSize": 318701228,
+  "patchSize": 31626951
 }
