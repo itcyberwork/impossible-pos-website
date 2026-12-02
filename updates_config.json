@@ -2,11 +2,11 @@
   "version": "1.3.153",
   "latestVersion": "1.3.153",
   "patchFileName": "patch-1.3.153.zip",
-  "releaseNotes": "Official OTA Update v1.3.153:\n- INDEPENDENT MULTI-STATION UPDATER: Secondary registers (Cashier 1, Cashier 2, etc.) now verify their own local disk version and local DigitalPersona native bridge version independently of the Central Server, allowing 1-click updates on every station even after the Server is already updated.\n- SINGLE-WINDOW INSTANCE LOCK: Prevents duplicate Impossible POS / Electron windows from opening on the taskbar simultaneously.\n- CLEAN STATION UPDATES: Skips redundant DigitalPersona installer execution when the manufacturer runtime is already installed.",
+  "releaseNotes": "Official Master Release v1.3.153:\n- AUTOMATIC DIGITALPERSONA 4500 NATIVE SETUP: The Windows installer now automatically prepares Windows 10/11 en-US permissions using the universal Administrators SID (preventing Error 1304 on all Windows languages), installs the official HID DigitalPersona 4500 USB driver and complete One Touch Runtime service, and starts the native biometric service out of the box.\n- INDEPENDENT MULTI-STATION UPDATER: Secondary registers check their own local disk and local native bridge version independently of the Central Server.\n- SINGLE-WINDOW INSTANCE LOCK: Prevents duplicate Impossible POS / Electron windows on the taskbar.\n- INSTANT MULTI-STATION BIOMETRIC SYNC & STRICT CLOCK-IN: Newly enrolled fingerprints sync across all stations within 1 second with strict Clock-In enforcement for all non-admin staff (including managers).",
   "mandatory": true,
-  "releaseDate": "2026-12-02T03:35:57.256Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.152/Impossible_POS_Setup_v1.3.152.exe",
+  "releaseDate": "2026-12-02T04:46:57.532Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.153/Impossible_POS_Setup_v1.3.153.exe",
   "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.153.zip",
-  "installerSize": 318669498,
+  "installerSize": 318686038,
   "patchSize": 31648415
 }
