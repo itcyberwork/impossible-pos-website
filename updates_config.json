@@ -4,9 +4,9 @@
   "patchFileName": "patch-1.3.153.zip",
   "releaseNotes": "Official Master Release v1.3.153:\n- AUTOMATIC DIGITALPERSONA 4500 NATIVE SETUP: The Windows installer now automatically prepares Windows 10/11 en-US permissions using the universal Administrators SID (preventing Error 1304 on all Windows languages), installs the official HID DigitalPersona 4500 USB driver and complete One Touch Runtime service, and starts the native biometric service out of the box.\n- INDEPENDENT MULTI-STATION UPDATER: Secondary registers check their own local disk and local native bridge version independently of the Central Server.\n- SINGLE-WINDOW INSTANCE LOCK: Prevents duplicate Impossible POS / Electron windows on the taskbar.\n- INSTANT MULTI-STATION BIOMETRIC SYNC & STRICT CLOCK-IN: Newly enrolled fingerprints sync across all stations within 1 second with strict Clock-In enforcement for all non-admin staff (including managers).",
   "mandatory": true,
-  "releaseDate": "2026-12-02T04:46:57.532Z",
+  "releaseDate": "2026-12-02T05:53:51.666Z",
   "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.153/Impossible_POS_Setup_v1.3.153.exe",
   "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.153.zip",
-  "installerSize": 318686038,
+  "installerSize": 318686197,
   "patchSize": 31648415
 }
