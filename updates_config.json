@@ -1,12 +1,12 @@
 {
-  "version": "1.3.150",
-  "latestVersion": "1.3.150",
-  "patchFileName": "patch-1.3.150.zip",
-  "releaseNotes": "Official Release v1.3.150:\n- 1:1 VISUAL MIRROR VIEW (PRODUCT INVENTORY): Complete synchronization of subcategories, top navigation pills ([ALL], [COGNAC], [WHISKEY]), product grid, and clean BACK navigation to Manager Panel without accidental jumps to classic table view.\n- ALCOHOL OPEN & CLOSE SHIFT WORKFLOW: 9 aligned columns including Open Shift date/time, Sold in POS, Close Shift date/time (with cross-midnight overnight shift support), and 1-touch Close Shift scale weighing modal.\n- ON-SCREEN TOUCH KEYBOARD IN VOID MODAL: Added dedicated alphanumeric on-screen touch keyboard directly inside the Void / Cancellation dialog so cashiers and waitresses can easily type custom void explanations on touchscreens.\n- REAL-TIME RED ALERT ON KITCHEN & BAR DISPLAYS (KDS): Voided orders now broadcast immediately to kitchen and bar displays (cocina.html / kds_bar.html) with an audible alarm chime and a bold, high-visibility bright red cancellation card with *** CANCELADO / VOID *** banner, void reason, and crossed-out items to prevent food and drink preparation waste.\n- AUTOMATIC DUAL ROUTING: Cancellation slips print to physical kitchen/bar printers when configured, while kitchen screens display real-time visual alerts.\n- ONE-TOUCH TABLET PAIRING: Prominent waitress pairing button on pairing screen with automatic mobile detection and zero station confusion.\n- PERMANENT COMANDA SETTINGS: Delivery Hub and comanda footer action buttons persist permanently across restarts.\n- LICENSING ACCURACY: Central Server $85/mo + Alcohol Module $100/mo + 3 Mobile Tablets (1 Free + 2 paid $40) = Exactly $225/mo.",
+  "version": "1.3.151",
+  "latestVersion": "1.3.151",
+  "patchFileName": "patch-1.3.151.zip",
+  "releaseNotes": "Official Release v1.3.151:\n- NATIVE DIGITALPERSONA BIOMETRIC LOGIN FIXED: Scanning a registered fingerprint on the main lock screen now immediately unlocks and enters the POS with the verified employee session.\n- BIOMETRIC MANAGER & ADMIN AUTHORIZATION FIXED: Fixed authorization callback binding and role enforcement when approving Settings, Inventory, Voids, or Cashier changes via fingerprint.\n- STRICT CLOCK-IN (PUNCH IN) ENFORCEMENT: All non-admin staff (including Managers and Cashiers) must Clock In before accessing the POS via fingerprint, PIN, or employee card. Admin retains unrestricted direct access at all times.\n- REAL-TIME PUNCH SYNC: Employee punch status is fetched fresh on every login attempt so Clock In takes effect immediately.",
   "mandatory": true,
-  "releaseDate": "2026-11-29T02:33:17.446Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.150/Impossible_POS_Setup_v1.3.150.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.150.zip",
-  "installerSize": 318700261,
-  "patchSize": 31646292
+  "releaseDate": "2026-12-02T02:20:50.148Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.151/Impossible_POS_Setup_v1.3.151.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.151.zip",
+  "installerSize": 318678625,
+  "patchSize": 31647694
 }
