@@ -1,12 +1,12 @@
 {
-  "version": "1.3.153",
-  "latestVersion": "1.3.153",
-  "patchFileName": "patch-1.3.153.zip",
-  "releaseNotes": "Official Master Release v1.3.153:\n- AUTOMATIC DIGITALPERSONA 4500 NATIVE SETUP: The Windows installer now automatically prepares Windows 10/11 en-US permissions using the universal Administrators SID (preventing Error 1304 on all Windows languages), installs the official HID DigitalPersona 4500 USB driver and complete One Touch Runtime service, and starts the native biometric service out of the box.\n- INDEPENDENT MULTI-STATION UPDATER: Secondary registers check their own local disk and local native bridge version independently of the Central Server.\n- SINGLE-WINDOW INSTANCE LOCK: Prevents duplicate Impossible POS / Electron windows on the taskbar.\n- INSTANT MULTI-STATION BIOMETRIC SYNC & STRICT CLOCK-IN: Newly enrolled fingerprints sync across all stations within 1 second with strict Clock-In enforcement for all non-admin staff (including managers).",
+  "version": "1.3.154",
+  "latestVersion": "1.3.154",
+  "patchFileName": "patch-1.3.154.zip",
+  "releaseNotes": "Official Master Release v1.3.154:\n- CLEAN DESKTOP EXPERIENCE: Installs only 2 icons on the Desktop (Impossible POS and RustDesk Remote Support, pre-bundled with zero extra downloads).\n- ORGANIZED DOCUMENTS KIT (Documents\\Impossible POS - Tools & Drivers): Includes 1-click access to DigitalPersona Runtime, U.are.U 4500 Driver, native compiled Cloud QR Gateway (Cloudflare .exe with bundled cloudflared.exe, zero .bat scripts), RustDesk Remote Support, and bilingual Quick Setup Guide.\n- AUTOMATIC DIGITALPERSONA 4500 NATIVE SETUP: Installs official DigitalPersona One Touch Runtime first and HID U.are.U 4500 Driver v4.1.0.217 second with universal Windows 10/11 en-US permission preparation (zero Error 1304).\n- INDEPENDENT MULTI-STATION UPDATER, SINGLE-WINDOW LOCK & INSTANT BIOMETRIC SYNC: All stations stay synchronized with strict Clock-In enforcement.",
   "mandatory": true,
-  "releaseDate": "2026-12-02T05:53:51.666Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.153/Impossible_POS_Setup_v1.3.153.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.153.zip",
-  "installerSize": 318686197,
-  "patchSize": 31648415
+  "releaseDate": "2026-12-02T07:09:43.589Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.154/Impossible_POS_Setup_v1.3.154.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.154.zip",
+  "installerSize": 329047328,
+  "patchSize": 31728463
 }
