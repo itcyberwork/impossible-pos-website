@@ -1,12 +1,12 @@
 {
-  "version": "1.3.156",
-  "latestVersion": "1.3.156",
-  "patchFileName": "patch-1.3.156.zip",
-  "releaseNotes": "Official Master & OTA Release v1.3.156:\n- AUTOMATIC STARTUP SYNC OF DESKTOP RUSTDESK & DOCUMENTS KIT: Every register automatically verifies and creates DesktopRustDesk and DocumentsImpossible POS - Tools & Drivers on startup so all computers worldwide stay 100% identical after any update.\n- ENGLISH-FIRST WAITRESS TABLETS & STATION PAIRING HUB: Rebuilt in English by default with Spanish toggle, synced strictly to verified cloud licenses (showing 0 when no tablets are contracted, no manual override box), numbered Tablet 1..N slots, 4-digit pairing approval, and zero QR/browser clutter.\n- MODERN LIGHTWEIGHT SCREEN & TABLET SETUP (.EXE): Native compiled Impossible_POS_Screen_Setup.exe for Waitress Tablets (selecting licensed slots Tablet 1..N), Kitchen KDS, Bar Display, Lobby TV, Runner, Hostess, Photo Hub and Bakery Special Orders with 4-digit pairing and fullscreen app launch (zero .bat scripts).\n- TWO-DROPS-OF-WATER OTA UPDATE: Existing registers updating via OTA now automatically receive RustDesk on the Desktop plus the complete Documents\\Impossible POS - Tools & Drivers kit so every station matches a fresh Master install.",
+  "version": "1.3.157",
+  "latestVersion": "1.3.157",
+  "patchFileName": "patch-1.3.157.zip",
+  "releaseNotes": "Official Master & OTA Release v1.3.157:\n- NEW 4-COLUMN ORDER & TABLE OPERATIONS GRID: Reorganized for fast cashier muscle memory with VOID ITEM, COMP, DISCOUNT, UNDO EDIT, GUEST #, CHANGE PARTY SIZE, APPLY GRATUITY (% or $), + CUSTOM ITEM, SPLIT CHECK, TRANSFER / COMBINE, TRANSFER SERVER, REORDER ROUND, SELECT MENU, VOID INVOICE, RESEND TO KITCHEN, BUYBACK, PAY FOR FUTURE PICKUP, FIND ORDER FOR PICKUP, PRINT BILL / CHECK, REFUND, plus bottom OPTIONS shortcut.\n- MANAGER PANEL O - DISCOUNTS: New Manager panel tab with built-in touch alphanumeric keyboard to configure Employee Discounts and custom percentage or dollar discounts synced across all registers.\n- COMPLETE PAY FOR FUTURE PICKUP & FIND ORDER FOR PICKUP WORKFLOW: Interactive touch calendar and time selector, Lookup Customer and Add New Customer screens with built-in touch keyboards, deposit/balance tracking, automatic official receipt printing with native CODE39 barcode, and barcode-scanner-ready pickup order retrieval directly into the active order.",
   "mandatory": true,
-  "releaseDate": "2026-12-02T08:42:37.918Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.156/Impossible_POS_Setup_v1.3.156.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.156.zip",
-  "installerSize": 329028747,
-  "patchSize": 52356902
+  "releaseDate": "2026-12-02T11:00:30.697Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.157/Impossible_POS_Setup_v1.3.157.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.157.zip",
+  "installerSize": 329053539,
+  "patchSize": 52385341
 }
