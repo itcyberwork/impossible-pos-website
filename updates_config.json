@@ -1,12 +1,12 @@
 {
-  "version": "1.3.154",
-  "latestVersion": "1.3.154",
-  "patchFileName": "patch-1.3.154.zip",
-  "releaseNotes": "Official Master Release v1.3.154:\n- CLEAN DESKTOP EXPERIENCE: Installs only 2 icons on the Desktop (Impossible POS and RustDesk Remote Support, pre-bundled with zero extra downloads).\n- ORGANIZED DOCUMENTS KIT (Documents\\Impossible POS - Tools & Drivers): Includes 1-click access to DigitalPersona Runtime, U.are.U 4500 Driver, native compiled Cloud QR Gateway (Cloudflare .exe with bundled cloudflared.exe, zero .bat scripts), RustDesk Remote Support, and bilingual Quick Setup Guide.\n- AUTOMATIC DIGITALPERSONA 4500 NATIVE SETUP: Installs official DigitalPersona One Touch Runtime first and HID U.are.U 4500 Driver v4.1.0.217 second with universal Windows 10/11 en-US permission preparation (zero Error 1304).\n- INDEPENDENT MULTI-STATION UPDATER, SINGLE-WINDOW LOCK & INSTANT BIOMETRIC SYNC: All stations stay synchronized with strict Clock-In enforcement.",
+  "version": "1.3.155",
+  "latestVersion": "1.3.155",
+  "patchFileName": "patch-1.3.155.zip",
+  "releaseNotes": "Official Master & OTA Release v1.3.155:\n- ENGLISH-FIRST WAITRESS TABLETS & STATION PAIRING HUB: Rebuilt in English by default with Spanish toggle, synced strictly to verified cloud licenses (showing 0 when no tablets are contracted, no manual override box), numbered Tablet 1..N slots, 4-digit pairing approval, and zero QR/browser clutter.\n- MODERN LIGHTWEIGHT SCREEN & TABLET SETUP (.EXE): Native compiled Impossible_POS_Screen_Setup.exe for Waitress Tablets (selecting licensed slots Tablet 1..N), Kitchen KDS, Bar Display, Lobby TV, Runner, Hostess, Photo Hub and Bakery Special Orders with 4-digit pairing and fullscreen app launch (zero .bat scripts).\n- TWO-DROPS-OF-WATER OTA UPDATE: Existing registers updating via OTA now automatically receive RustDesk on the Desktop plus the complete Documents\\Impossible POS - Tools & Drivers kit so every station matches a fresh Master install.",
   "mandatory": true,
-  "releaseDate": "2026-12-02T07:09:43.589Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.154/Impossible_POS_Setup_v1.3.154.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.154.zip",
-  "installerSize": 329047328,
-  "patchSize": 31728463
+  "releaseDate": "2026-12-02T08:11:35.321Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.155/Impossible_POS_Setup_v1.3.155.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.155.zip",
+  "installerSize": 329023392,
+  "patchSize": 52356002
 }
