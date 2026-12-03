@@ -1,12 +1,12 @@
 {
-  "version": "1.3.163",
-  "latestVersion": "1.3.163",
-  "patchFileName": "patch-1.3.163.zip",
-  "releaseNotes": "Official Master & OTA Release v1.3.163:\n- CLEAN SCROLL-DOWN CATEGORY SELECTORS (ZERO BUTTON CLUTTER): Replaced the crowded top category tab buttons and form category pill buttons with clean scroll-down dropdowns containing all 18 pre-built liquor and beverage categories.\n- RESTORED & VERIFIED INDEPENDENT SCROLLBARS: Fixed the flex container chain inside Manager Panel -> Alcohol & Bottle Control so the right-side Bottle Details form always scrolls smoothly all the way to Save & Next Bottle while the left-side Bottle Catalog scrolls independently with its 9 sticky column headers permanently pinned.\n- COMPACT TOP HEADERS FOR MAXIMUM WORKSPACE: Reduced title size and vertical padding on System Menu Options, Manager Panel, and Alcohol & Bottle Control to maximize visible workspace.",
+  "version": "1.3.164",
+  "latestVersion": "1.3.164",
+  "patchFileName": "patch-1.3.164.zip",
+  "releaseNotes": "Official Master & OTA Release v1.3.164:\n- FIXED ASSIGN ROLE DROPDOWN IN STATION PAIRING: Replaced the native OS select inside the pairing approval popup with a 100% in-DOM touch-friendly role menu (including Bar Display, Kitchen Display 1/2, Lobby TV, Runner, Hostess, Special Orders, Photo Hub, Kiosk, POS 2) so it always opens reliably on Windows touchscreens and kiosk displays.\n- FIXED WINDOWS ELECTRON KIOSK DROPDOWN Z-ORDER GLOBALLY: Removed screen-saver always-on-top layer from main.js while keeping native fullscreen kiosk mode so all dropdown menus across the entire POS always render on top.\n- ADDED DIRECT ROLE PICKER IN WAITRESS TABLETS & STATION PAIRING: Pending screens inside the Station Pairing panel now include a role selector directly next to Accept so Bar Display can be chosen and approved in one click.\n- 100% ALCOHOL EDIT & SAVE PRESERVATION: Fixed editAlcoholProduct and database.saveAlcoholProduct to UPDATE existing bottles cleanly without wiping Current Stock, Full/Empty (Tare) reference weights, or shift history; added safe lb/gram weight normalization so legacy pound weights never divide down to 0 lb on edit, and zero-stock bottles always retain their permanent Full and Tare weights.\n- FIXED OPTIONS CASHIER/MANAGER PANE OVERLAP: Replaced inline Manager pane display styling with strict CSS class scoping (.opt-pane:not(.active) { display: none !important; }) so Cashier Options and Manager Panel can never stack on screen simultaneously.\n- NEW MINI & BUSINESS CARD TABLE QR INSERTS: Added 2\" x 2.5\" Mini Table Cards (16 per Letter sheet, 4x4) and 2\" x 3.5\" Standard Business Cards (12 per Letter sheet, 4x3) with full English Only, Solo Espanol, Bilingual, All 3 Sets support, scaled crisp QR codes, and row-mirrored double-sided duplex alignment.",
   "mandatory": true,
-  "releaseDate": "2026-12-03T02:51:14.381Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.163/Impossible_POS_Setup_v1.3.163.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.163.zip",
-  "installerSize": 329057383,
-  "patchSize": 52398964
+  "releaseDate": "2026-12-03T03:22:27.870Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.164/Impossible_POS_Setup_v1.3.164.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.164.zip",
+  "installerSize": 329071956,
+  "patchSize": 52402605
 }
