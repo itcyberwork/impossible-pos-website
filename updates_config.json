@@ -1,12 +1,12 @@
 {
-  "version": "1.3.160",
-  "latestVersion": "1.3.160",
-  "patchFileName": "patch-1.3.160.zip",
-  "releaseNotes": "Official Master & OTA Release v1.3.160:\n- UNIVERSAL MAGNETIC CARD READER FIX: Fixed normalizeCardCode so magnetic cards starting with '=' or '^' (or Track-1 '%E?' error prefixes) are never cleared to empty during Employee registration or Splash login; added 450ms swipe buffer timeout and dual raw/normalized card matching across all 12 standard magstripe formats.\n- INCLUDES ALL v1.3.159 IMPROVEMENTS: Full security lockdown on Exit & auto-timeout returning cleanly to Main Menu, permanent TABLET 1/2/3 badge, Options access on tablets with role locks, hardware model + IP identification, and 1-tap Identify screen flash.",
+  "version": "1.3.161",
+  "latestVersion": "1.3.161",
+  "patchFileName": "patch-1.3.161.zip",
+  "releaseNotes": "Official Master & OTA Release v1.3.161:\n- ALCOHOL BOTTLE SIZE (ML) IDENTIFIER: Added a dedicated Bottle Size (ml) selector (375 ml, 750 ml, 1000 ml, 1750 ml, 2000 ml, 3000 ml, or Custom ml) right after Brand and Model in Alcohol & Bottle Control with clear size badges in the catalog table, without altering weighed ounces.\n- ZERO-IP 4-DIGIT CLOUD TABLET PAIRING: New Pair Tablet & Screen flow with per-slot Pair Tablet 1/2/3 4-digit codes connected via cloud bridge to impossiblepos.com/connect.html (Android/Samsung, Apple iPad/iPhone, and Windows); tablet confirms \"ARE YOU TABLET 1?\" -> \"YES, THIS IS TABLET 1\", saves exact device brand/model + IP on the server, and permanently displays THIS IS TABLET 1/2/3 on both the locked login screen and the POS header bar.",
   "mandatory": true,
-  "releaseDate": "2026-12-03T01:05:30.703Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.160/Impossible_POS_Setup_v1.3.160.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.160.zip",
-  "installerSize": 329047933,
-  "patchSize": 52390867
+  "releaseDate": "2026-12-03T01:43:37.455Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.161/Impossible_POS_Setup_v1.3.161.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.161.zip",
+  "installerSize": 329045743,
+  "patchSize": 52394400
 }
