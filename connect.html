@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Impossible POS | Connect Waitress Tablet &amp; Screen</title>
+  <link rel="icon" type="image/png" href="logo_clean.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Impossible POS">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: radial-gradient(circle at top, #131c31 0%, #070b14 65%);
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 18px 14px 36px;
+    }
+    .topbar {
+      width: 100%;
+      max-width: 680px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 900;
+      font-size: 16px;
+      letter-spacing: 0.4px;
+      color: #fff;
+      text-decoration: none;
+    }
+    .brand img { width: 34px; height: 34px; border-radius: 8px; }
+    .lang-pill {
+      display: inline-flex;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: #cbd5e1;
+      font-weight: 800;
+      font-size: 11px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: #0ea5e9; color: #000; }
+
+    .card {
+      width: 100%;
+      max-width: 680px;
+      background: rgba(15, 23, 42, 0.92);
+      border: 1.5px solid rgba(56, 189, 248, 0.35);
+      border-radius: 18px;
+      padding: 22px 20px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+    }
+    h1 {
+      font-size: 22px;
+      font-weight: 900;
+      text-align: center;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+    .sub {
+      text-align: center;
+      font-size: 13px;
+      color: #94a3b8;
+      line-height: 1.45;
+      margin-bottom: 18px;
+    }
+    .device-badge {
+      display: inline-block;
+      margin: 0 auto 16px;
+      background: rgba(14, 165, 233, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      color: #38bdf8;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .center-wrap { text-align: center; }
+
+    .platform-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 560px) {
+      .platform-grid { grid-template-columns: 1fr; }
+    }
+    .plat-btn {
+      background: rgba(255,255,255,0.04);
+      border: 1.5px solid rgba(255,255,255,0.14);
+      border-radius: 12px;
+      padding: 12px 10px;
+      color: #fff;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      align-items: center;
+      justify-content: center;
+    }
+    .plat-btn.active {
+      border-color: #30d158;
+      background: rgba(48, 209, 88, 0.14);
+    }
+    .plat-title { font-size: 13px; font-weight: 900; color: #fff; }
+    .plat-sub { font-size: 11px; color: #94a3b8; }
+
+    .code-box-wrap {
+      background: rgba(2, 6, 23, 0.75);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 14px;
+      padding: 18px 14px;
+      margin-bottom: 14px;
+    }
+    .step-label {
+      font-size: 12px;
+      font-weight: 800;
+      color: #38bdf8;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      text-align: center;
+      margin-bottom: 12px;
+    }
+    .digits-row {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .digit-cell {
+      width: 62px;
+      height: 72px;
+      border-radius: 12px;
+      border: 2px solid rgba(56, 189, 248, 0.45);
+      background: #0b1220;
+      color: #fff;
+      font-size: 34px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: monospace;
+    }
+    .digit-cell.filled {
+      border-color: #30d158;
+      background: rgba(48, 209, 88, 0.14);
+      color: #30d158;
+    }
+    .keypad {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      max-width: 320px;
+      margin: 0 auto 16px;
+    }
+    .kp-btn {
+      height: 54px;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(255,255,255,0.06);
+      color: #fff;
+      font-size: 22px;
+      font-weight: 900;
+      cursor: pointer;
+    }
+    .kp-btn:active { background: rgba(56, 189, 248, 0.3); }
+    .kp-btn.fn { font-size: 14px; color: #fbbf24; }
+    .btn-connect {
+      width: 100%;
+      max-width: 320px;
+      display: block;
+      margin: 0 auto;
+      padding: 15px 18px;
+      border: none;
+      border-radius: 12px;
+      background: #30d158;
+      color: #000;
+      font-size: 16px;
+      font-weight: 900;
+      cursor: pointer;
+    }
+    .btn-connect:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .status-msg {
+      margin-top: 12px;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      min-height: 20px;
+      color: #fbbf24;
+    }
+    .status-msg.err { color: #ff6961; }
+    .status-msg.ok { color: #30d158; }
+
+    .install-box {
+      margin-top: 14px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 12px;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+    .btn-install {
+      margin-top: 8px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: 1px solid #38bdf8;
+      background: rgba(56, 189, 248, 0.16);
+      color: #fff;
+      font-weight: 800;
+      font-size: 12.5px;
+      cursor: pointer;
+      display: inline-block;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <a href="index.html" class="brand">
+      <img src="logo_clean.png" alt="Impossible POS">
+      <span>IMPOSSIBLE POS</span>
+    </a>
+    <div class="lang-pill">
+      <button type="button" class="lang-btn active" id="btnLangEn" onclick="setLang('en')">EN</button>
+      <button type="button" class="lang-btn" id="btnLangEs" onclick="setLang('es')">ES</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h1 id="lblTitle">Connect Waitress Tablet &amp; Screen</h1>
+    <p class="sub" id="lblSub">Select your device below, then enter the 4-digit pairing number shown on your POS Server (Options -&gt; Waitress Tablets -&gt; Pair Tablet).</p>
+    <div class="center-wrap">
+      <div class="device-badge" id="detectedHardwareBadge">Detecting device...</div>
+    </div>
+
+    <!-- 3 Platform Buttons -->
+    <div class="platform-grid">
+      <button type="button" class="plat-btn" id="platAndroid" onclick="selectPlatform('android')">
+        <span class="plat-title">Android / Samsung</span>
+        <span class="plat-sub" id="lblPlatAndroidSub">Galaxy Tab / Android / Sunmi</span>
+      </button>
+      <button type="button" class="plat-btn" id="platApple" onclick="selectPlatform('apple')">
+        <span class="plat-title">Apple iPad / iPhone</span>
+        <span class="plat-sub" id="lblPlatAppleSub">iPadOS / Safari Fullscreen</span>
+      </button>
+      <a href="https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.161/Impossible_POS_Screen_Setup.exe" class="plat-btn" id="platWindows">
+        <span class="plat-title">Windows Tablet / PC</span>
+        <span class="plat-sub" id="lblPlatWinSub">Download Screen Setup (.exe)</span>
+      </a>
+    </div>
+
+    <!-- 4-Digit Code Entry -->
+    <div class="code-box-wrap">
+      <div class="step-label" id="lblEnterCodeTitle">Enter 4-Digit Pairing Number from Your Server</div>
+      <div class="digits-row">
+        <div class="digit-cell" id="d0">-</div>
+        <div class="digit-cell" id="d1">-</div>
+        <div class="digit-cell" id="d2">-</div>
+        <div class="digit-cell" id="d3">-</div>
+      </div>
+
+      <div class="keypad">
+        <button type="button" class="kp-btn" onclick="pressDigit('1')">1</button>
+        <button type="button" class="kp-btn" onclick="pressDigit('2')">2</button>
+        <button type="button" class="kp-btn" onclick="pressDigit('3')">3</button>
+        <button type="button" class="kp-btn" onclick="pressDigit('4')">4</button>
+        <button type="button" class="kp-btn" onclick="pressDigit('5')">5</button>
+        <button type="button" class="kp-btn" onclick="pressDigit('6')">6</button>
+        <button type="button" class="kp-btn" onclick="pressDigit('7')">7</button>
+        <button type="button" class="kp-btn" onclick="pressDigit('8')">8</button>
+        <button type="button" class="kp-btn" onclick="pressDigit('9')">9</button>
+        <button type="button" class="kp-btn fn" onclick="clearDigits()">CLR</button>
+        <button type="button" class="kp-btn" onclick="pressDigit('0')">0</button>
+        <button type="button" class="kp-btn fn" onclick="backspaceDigit()">DEL</button>
+      </div>
+
+      <button type="button" class="btn-connect" id="btnConnectNow" onclick="submitPairingCode()" disabled>Connect Tablet Now</button>
+      <div class="status-msg" id="statusMsg"></div>
+    </div>
+
+    <!-- Platform Quick Install Tip -->
+    <div class="install-box" id="installTipBox">
+      <strong id="lblInstallTipTitle">Keep Impossible POS on your tablet Home Screen:</strong>
+      <div id="lblInstallTipBody">On Android / Samsung Chrome, tap the Install App button below (or menu -&gt; Add to Home screen). On Apple iPad Safari, tap Share -&gt; Add to Home Screen.</div>
+      <button type="button" class="btn-install" id="btnInstallApp" onclick="triggerInstallApp()">Install App Icon on This Tablet</button>
+    </div>
+  </div>
+
+  <script>
+    const CLOUD_API = 'https://impossible-pos-licenses.onrender.com';
+    let currentLang = 'en';
+    let codeBuf = '';
+    let deferredInstallPrompt = null;
+
+    function detectFriendlyHardwareName() {
+      const ua = navigator.userAgent || '';
+      const w = Math.min(window.screen.width || 0, window.screen.height || 0);
+      const h = Math.max(window.screen.width || 0, window.screen.height || 0);
+      const res = (w && h) ? (' (' + h + 'x' + w + ')') : '';
+      if (/iPad/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'Apple iPad' + res;
+      if (/iPhone/i.test(ua)) return 'Apple iPhone' + res;
+      const sm = ua.match(/\b(SM-[A-Z0-9]+)\b/i);
+      if (sm) return 'Samsung ' + sm[1].toUpperCase() + res;
+      if (/Samsung|Galaxy/i.test(ua)) return 'Samsung Tablet' + res;
+      if (/Sunmi/i.test(ua)) return 'Sunmi POS Tablet' + res;
+      if (/KF[A-Z0-9]+|Silk/i.test(ua)) return 'Amazon Fire Tablet' + res;
+      if (/Android/i.test(ua)) {
+        const m = ua.match(/Android[^;]*;\s*([^;)]+)\s+Build/i);
+        return (m && m[1] ? m[1].trim() : 'Android Tablet') + res;
+      }
+      if (/Windows/i.test(ua)) return 'Windows Tablet / PC' + res;
+      return 'Tablet Device' + res;
+    }
+
+    function selectPlatform(p) {
+      document.getElementById('platAndroid').classList.toggle('active', p === 'android');
+      document.getElementById('platApple').classList.toggle('active', p === 'apple');
+      const tipBody = document.getElementById('lblInstallTipBody');
+      if (p === 'apple') {
+        tipBody.innerText = currentLang === 'es'
+          ? 'En Apple iPad / iPhone (Safari): toca el boton Compartir y elige "Agregar a pantalla de inicio" para abrir siempre en pantalla completa.'
+          : 'On Apple iPad / iPhone (Safari): tap the Share button and select "Add to Home Screen" to launch fullscreen anytime.';
+      } else {
+        tipBody.innerText = currentLang === 'es'
+          ? 'En Android / Samsung (Chrome): toca el boton Instalar App abajo, o los 3 puntos arriba a la derecha -> "Agregar a pantalla principal".'
+          : 'On Android / Samsung (Chrome): tap Install App below, or tap the 3 dots menu -> "Add to Home screen".';
+      }
+    }
+
+    function setLang(l) {
+      currentLang = (l === 'es') ? 'es' : 'en';
+      document.getElementById('btnLangEn').classList.toggle('active', currentLang === 'en');
+      document.getElementById('btnLangEs').classList.toggle('active', currentLang === 'es');
+      const isEs = currentLang === 'es';
+      document.getElementById('lblTitle').innerText = isEs ? 'Conectar Tableta de Mesera o Pantalla' : 'Connect Waitress Tablet & Screen';
+      document.getElementById('lblSub').innerText = isEs
+        ? 'Elige tu aparato abajo y escribe el numero de 4 digitos que aparece en tu Servidor POS (Options -> Waitress Tablets -> Pair Tablet).'
+        : 'Select your device below, then enter the 4-digit pairing number shown on your POS Server (Options -> Waitress Tablets -> Pair Tablet).';
+      document.getElementById('lblEnterCodeTitle').innerText = isEs ? 'Ingresa el Codigo de 4 Digitos de tu Servidor' : 'Enter 4-Digit Pairing Number from Your Server';
+      document.getElementById('btnConnectNow').innerText = isEs ? 'Conectar Tableta Ahora' : 'Connect Tablet Now';
+      document.getElementById('lblInstallTipTitle').innerText = isEs ? 'Dejar el icono de Impossible POS en esta tableta:' : 'Keep Impossible POS on your tablet Home Screen:';
+      document.getElementById('btnInstallApp').innerText = isEs ? 'Instalar Icono en Esta Tableta' : 'Install App Icon on This Tablet';
+    }
+
+    function renderDigits() {
+      for (let i = 0; i < 4; i++) {
+        const el = document.getElementById('d' + i);
+        if (codeBuf[i]) {
+          el.innerText = codeBuf[i];
+          el.classList.add('filled');
+        } else {
+          el.innerText = '-';
+          el.classList.remove('filled');
+        }
+      }
+      document.getElementById('btnConnectNow').disabled = (codeBuf.length < 4);
+    }
+
+    function pressDigit(d) {
+      if (codeBuf.length >= 4) return;
+      codeBuf += String(d);
+      renderDigits();
+      document.getElementById('statusMsg').innerText = '';
+    }
+    function backspaceDigit() {
+      codeBuf = codeBuf.slice(0, -1);
+      renderDigits();
+    }
+    function clearDigits() {
+      codeBuf = '';
+      renderDigits();
+      document.getElementById('statusMsg').innerText = '';
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key >= '0' && e.key <= '9') pressDigit(e.key);
+      else if (e.key === 'Backspace') backspaceDigit();
+      else if (e.key === 'Enter' && codeBuf.length === 4) submitPairingCode();
+    });
+
+    async function submitPairingCode() {
+      if (codeBuf.length < 4) return;
+      const isEs = currentLang === 'es';
+      const st = document.getElementById('statusMsg');
+      const btn = document.getElementById('btnConnectNow');
+      btn.disabled = true;
+      st.className = 'status-msg';
+      st.innerText = isEs ? 'Buscando tu servidor POS en la red...' : 'Finding your POS Server...';
+      try {
+        const res = await fetch(CLOUD_API + '/api/pairing/lookup/' + encodeURIComponent(codeBuf));
+        const data = await res.json();
+        if (!res.ok || !data.found || !data.localUrl) {
+          st.className = 'status-msg err';
+          st.innerText = isEs
+            ? 'Codigo no encontrado o expirado. Presiona Pair Tablet en tu Servidor POS para sacar un codigo nuevo.'
+            : (data.error || 'Code not found or expired. Click Pair Tablet on your POS Server to generate a fresh code.');
+          btn.disabled = false;
+          return;
+        }
+        st.className = 'status-msg ok';
+        st.innerText = isEs
+          ? ('Servidor encontrado! Conectando como ' + (data.label || ('TABLET ' + data.slot)) + '...')
+          : ('Server found! Connecting as ' + (data.label || ('TABLET ' + data.slot)) + '...');
+        const hw = encodeURIComponent(detectFriendlyHardwareName());
+        const target = data.localUrl.replace(/\/+$/, '') + '/caja_v14.html?mode=waitress&slot=' + encodeURIComponent(data.slot || 1) + '&pairCode=' + encodeURIComponent(codeBuf) + '&hw=' + hw;
+        setTimeout(() => { window.location.href = target; }, 500);
+      } catch (err) {
+        st.className = 'status-msg err';
+        st.innerText = isEs ? 'Error de conexion con la nube. Verifica que esta tableta tenga internet.' : 'Cloud connection error. Make sure this tablet has internet access.';
+        btn.disabled = false;
+      }
+    }
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+    });
+
+    function triggerInstallApp() {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        deferredInstallPrompt.userChoice.finally(() => { deferredInstallPrompt = null; });
+      } else {
+        const st = document.getElementById('statusMsg');
+        st.className = 'status-msg';
+        st.innerText = currentLang === 'es'
+          ? 'Usa el menu del navegador (3 puntos en Chrome o Compartir en Safari) -> Agregar a pantalla principal.'
+          : 'Use your browser menu (3 dots in Chrome or Share in Safari) -> Add to Home Screen.';
+      }
+    }
+
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js').catch(() => {});
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const hw = detectFriendlyHardwareName();
+      document.getElementById('detectedHardwareBadge').innerText = 'Device Detected: ' + hw;
+      const ua = navigator.userAgent || '';
+      if (/iPad|iPhone/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
+        selectPlatform('apple');
+      } else {
+        selectPlatform('android');
+      }
+      renderDigits();
+    });
+  </script>
+</body>
+</html>
