@@ -1,12 +1,12 @@
 {
-  "version": "1.3.161",
-  "latestVersion": "1.3.161",
-  "patchFileName": "patch-1.3.161.zip",
-  "releaseNotes": "Official Master & OTA Release v1.3.161:\n- ALCOHOL BOTTLE SIZE (ML) IDENTIFIER: Added a dedicated Bottle Size (ml) selector (375 ml, 750 ml, 1000 ml, 1750 ml, 2000 ml, 3000 ml, or Custom ml) right after Brand and Model in Alcohol & Bottle Control with clear size badges in the catalog table, without altering weighed ounces.\n- ZERO-IP 4-DIGIT CLOUD TABLET PAIRING: New Pair Tablet & Screen flow with per-slot Pair Tablet 1/2/3 4-digit codes connected via cloud bridge to impossiblepos.com/connect.html (Android/Samsung, Apple iPad/iPhone, and Windows); tablet confirms \"ARE YOU TABLET 1?\" -> \"YES, THIS IS TABLET 1\", saves exact device brand/model + IP on the server, and permanently displays THIS IS TABLET 1/2/3 on both the locked login screen and the POS header bar.",
+  "version": "1.3.162",
+  "latestVersion": "1.3.162",
+  "patchFileName": "patch-1.3.162.zip",
+  "releaseNotes": "Official Master & OTA Release v1.3.162:\n- SEQUENTIAL MULTI-OPEN-BOTTLE WEIGHING (ZERO DUPLICATION): Set open bottle count in advance (1, 2, 3, etc.) and weigh them sequentially (Bottle 1/N, 2/N, 3/N) with live weight chips and strict anti-duplicate protection.\n- PERMANENT STICKY TABLE HEADERS IN ALCOHOL CONTROL: All 9 column headers (Barcode, Brand / Product, Weights, Current Stock, Shot, Open Shift, Sold, Close Shift, Actions) remain permanently pinned directly under Alcohol & Bottle Control while scrolling.\n- PRE-BUILT ALCOHOL TYPE / CATEGORY CLASSIFICATION: Added 18 pre-built liquor and beverage categories (Tequila, Mezcal, Cognac, Whiskey, Bourbon, Scotch, Vodka, Rum, Gin, Brandy, Liqueur / Sweet, Champagne, Wine, Schnapps / Cordials, Sake / Soju, Mixers / Syrups, Beer / Seltzer, Other) between Scan Barcode and Brand, plus pinned one-tap category filter tabs above the Bottle Catalog.",
   "mandatory": true,
-  "releaseDate": "2026-12-03T01:43:37.455Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.161/Impossible_POS_Setup_v1.3.161.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.161.zip",
-  "installerSize": 329045743,
-  "patchSize": 52394400
+  "releaseDate": "2026-12-03T02:29:15.700Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.162/Impossible_POS_Setup_v1.3.162.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.162.zip",
+  "installerSize": 329047508,
+  "patchSize": 52399340
 }
