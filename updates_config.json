@@ -1,12 +1,12 @@
 {
-  "version": "1.3.159",
-  "latestVersion": "1.3.159",
-  "patchFileName": "patch-1.3.159.zip",
-  "releaseNotes": "Official Master & OTA Release v1.3.159:\n- MAGNETIC CARD NORMALIZATION & STRICT ADMIN LOGIN: Unified magnetic track normalization across saving and swiping (fixing '=' and '^' track mismatches), blocked duplicate card assignment across employees, displayed verified Name + Role on swipe, and strictly limited Clock-In bypass to Admin only.\n- FULL SECURITY LOCKDOWN ON EXIT & INACTIVITY TIMEOUT: Locking the register via Exit or auto-timeout now automatically closes ALL open modals (including Options, Manager Panel, Setup, Alcohol Control, and Employees), clears temporary authorizations, and resets cleanly back to the Main Menu.\n- COMPLETE WAITRESS TABLET IDENTIFICATION & CONTROL: Waitress tablets now display a permanent TABLET 1/2/3 badge and keep the Options button accessible with role-based locks; English by default with Spanish toggle; Central Server Hub displays exact hardware model (Apple iPad, Samsung model, Android/Windows + screen resolution), IP, active staff, requires explicit 4-digit pairing approval (persisted across restarts), and includes a 1-tap Identify button to flash and beep the exact physical tablet.",
+  "version": "1.3.160",
+  "latestVersion": "1.3.160",
+  "patchFileName": "patch-1.3.160.zip",
+  "releaseNotes": "Official Master & OTA Release v1.3.160:\n- UNIVERSAL MAGNETIC CARD READER FIX: Fixed normalizeCardCode so magnetic cards starting with '=' or '^' (or Track-1 '%E?' error prefixes) are never cleared to empty during Employee registration or Splash login; added 450ms swipe buffer timeout and dual raw/normalized card matching across all 12 standard magstripe formats.\n- INCLUDES ALL v1.3.159 IMPROVEMENTS: Full security lockdown on Exit & auto-timeout returning cleanly to Main Menu, permanent TABLET 1/2/3 badge, Options access on tablets with role locks, hardware model + IP identification, and 1-tap Identify screen flash.",
   "mandatory": true,
-  "releaseDate": "2026-12-03T00:26:02.640Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.159/Impossible_POS_Setup_v1.3.159.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.159.zip",
-  "installerSize": 329045145,
-  "patchSize": 52390519
+  "releaseDate": "2026-12-03T01:05:30.703Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.160/Impossible_POS_Setup_v1.3.160.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.160.zip",
+  "installerSize": 329047933,
+  "patchSize": 52390867
 }
