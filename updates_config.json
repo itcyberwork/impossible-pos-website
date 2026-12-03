@@ -1,12 +1,12 @@
 {
-  "version": "1.3.158",
-  "latestVersion": "1.3.158",
-  "patchFileName": "patch-1.3.158.zip",
-  "releaseNotes": "Official Master & OTA Release v1.3.158:\n- UNIVERSAL 5-COLUMN TOUCH MODIFIER MATRIX: Expanded the Customize Item / Modifiers modal to full touchscreen width (1280px / 96vw) with a 5-column matrix and large, uniform touch buttons (78px height) across all products for maximum speed and zero cramping.\n- INCLUDES ALL v1.3.157 FEATURES: 4-column Order & Table Operations grid, Manager Panel O - Discounts with on-screen keyboard, and complete 4-step Pay for Future Pickup + automatic CODE39 barcode receipt + Find Order for Pickup scanner retrieval.",
+  "version": "1.3.159",
+  "latestVersion": "1.3.159",
+  "patchFileName": "patch-1.3.159.zip",
+  "releaseNotes": "Official Master & OTA Release v1.3.159:\n- MAGNETIC CARD NORMALIZATION & STRICT ADMIN LOGIN: Unified magnetic track normalization across saving and swiping (fixing '=' and '^' track mismatches), blocked duplicate card assignment across employees, displayed verified Name + Role on swipe, and strictly limited Clock-In bypass to Admin only.\n- FULL SECURITY LOCKDOWN ON EXIT & INACTIVITY TIMEOUT: Locking the register via Exit or auto-timeout now automatically closes ALL open modals (including Options, Manager Panel, Setup, Alcohol Control, and Employees), clears temporary authorizations, and resets cleanly back to the Main Menu.\n- COMPLETE WAITRESS TABLET IDENTIFICATION & CONTROL: Waitress tablets now display a permanent TABLET 1/2/3 badge and keep the Options button accessible with role-based locks; English by default with Spanish toggle; Central Server Hub displays exact hardware model (Apple iPad, Samsung model, Android/Windows + screen resolution), IP, active staff, requires explicit 4-digit pairing approval (persisted across restarts), and includes a 1-tap Identify button to flash and beep the exact physical tablet.",
   "mandatory": true,
-  "releaseDate": "2026-12-02T11:58:06.640Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.158/Impossible_POS_Setup_v1.3.158.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.158.zip",
-  "installerSize": 329045534,
-  "patchSize": 52385332
+  "releaseDate": "2026-12-03T00:26:02.640Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.159/Impossible_POS_Setup_v1.3.159.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.159.zip",
+  "installerSize": 329045145,
+  "patchSize": 52390519
 }
