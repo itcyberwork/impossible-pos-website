@@ -1,12 +1,12 @@
 {
-  "version": "1.3.164",
-  "latestVersion": "1.3.164",
-  "patchFileName": "patch-1.3.164.zip",
-  "releaseNotes": "Official Master & OTA Release v1.3.164:\n- FIXED ASSIGN ROLE DROPDOWN IN STATION PAIRING: Replaced the native OS select inside the pairing approval popup with a 100% in-DOM touch-friendly role menu (including Bar Display, Kitchen Display 1/2, Lobby TV, Runner, Hostess, Special Orders, Photo Hub, Kiosk, POS 2) so it always opens reliably on Windows touchscreens and kiosk displays.\n- FIXED WINDOWS ELECTRON KIOSK DROPDOWN Z-ORDER GLOBALLY: Removed screen-saver always-on-top layer from main.js while keeping native fullscreen kiosk mode so all dropdown menus across the entire POS always render on top.\n- ADDED DIRECT ROLE PICKER IN WAITRESS TABLETS & STATION PAIRING: Pending screens inside the Station Pairing panel now include a role selector directly next to Accept so Bar Display can be chosen and approved in one click.\n- 100% ALCOHOL EDIT & SAVE PRESERVATION: Fixed editAlcoholProduct and database.saveAlcoholProduct to UPDATE existing bottles cleanly without wiping Current Stock, Full/Empty (Tare) reference weights, or shift history; added safe lb/gram weight normalization so legacy pound weights never divide down to 0 lb on edit, and zero-stock bottles always retain their permanent Full and Tare weights.\n- FIXED OPTIONS CASHIER/MANAGER PANE OVERLAP: Replaced inline Manager pane display styling with strict CSS class scoping (.opt-pane:not(.active) { display: none !important; }) so Cashier Options and Manager Panel can never stack on screen simultaneously.\n- NEW MINI & BUSINESS CARD TABLE QR INSERTS: Added 2\" x 2.5\" Mini Table Cards (16 per Letter sheet, 4x4) and 2\" x 3.5\" Standard Business Cards (12 per Letter sheet, 4x3) with full English Only, Solo Espanol, Bilingual, All 3 Sets support, scaled crisp QR codes, and row-mirrored double-sided duplex alignment.",
+  "version": "1.3.165",
+  "latestVersion": "1.3.165",
+  "patchFileName": "patch-1.3.165.zip",
+  "releaseNotes": "Official Master & OTA Release v1.3.165:\n- FIXED BAR KDS BLANK SCREEN CRASH (kds_bar.js): Defined missing isPreparing state inside renderKDS(), fixed undefined renderOrders() calls in Prepare/Dismiss actions, added productId lookup for modifier/bucket items, routed sealed bottles (Bottle Service) to Bar KDS, and expanded bar drink/bucket/beer keyword matching.\n- FIXED TABLE HEADER STUCK AFTER SEND: Clearing a table order on SEND or switching to Walk In / To Go now cleanly clears and hides the table/guest header (#cartTabHeader) so the POS is immediately ready for the next order.\n- FIXED WALK-IN & TO-GO SEND LOOP: Selecting Walk In or To Go now sends immediately on SEND without re-opening the destination modal and without falsely blocking multiple Walk In / To Go orders as duplicate open tabs.\n- FIXED SHOWCUSTOMINPUTPROMPT MODAL: Replaced accidental sub-tab folder modal reuse with a clean dedicated text prompt modal so To Go and other prompts never display liquor folder creation fields.\n- 1-CLICK EMPTY TABLE ENTRY ON FLOOR MAP: Tapping an available table in the Floor Map now jumps directly into ordering for that table (Guest 1) with zero extra popups, while occupied tables retain Recall/Check/Seat actions.\n- FIXED ALCOHOL CATEGORY DROPDOWNS ON WINDOWS TOUCHSCREENS: Replaced native OS select dropdowns in Alcohol & Bottle Control (both the catalog filter and Bottle Details type selector) with 100% in-DOM touch-friendly category picker grids that always open reliably on Windows kiosk touchscreens.",
   "mandatory": true,
-  "releaseDate": "2026-12-03T03:22:27.870Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.164/Impossible_POS_Setup_v1.3.164.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.164.zip",
-  "installerSize": 329071956,
-  "patchSize": 52402605
+  "releaseDate": "2026-12-04T23:15:46.320Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.165/Impossible_POS_Setup_v1.3.165.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.165.zip",
+  "installerSize": 329088804,
+  "patchSize": 52403917
 }
