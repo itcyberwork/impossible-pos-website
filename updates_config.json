@@ -1,12 +1,12 @@
 {
-  "version": "1.3.169",
-  "latestVersion": "1.3.169",
-  "patchFileName": "patch-1.3.169.zip",
-  "releaseNotes": "Official Master & OTA Release v1.3.169:\n- VIRGIN COCKTAIL RECIPE, LIQUOR UPGRADE & DOUBLE (2X) ENGINE: Added a complete Cocktail Recipe & Liquor Control editor inside Impossible Mirror (Edit Product) so any business can configure single-liquor or multi-liquor mixed drinks (e.g. 1.5 oz base liquor, 2 oz base liquor, or 4-5 base liquors at 0.5 oz each) linked directly to bottles in Alcohol & Bottle Control, with zero hardcoded products or brands.\n- CUSTOMER LIQUOR BRAND UPGRADES & SINGLE/DOUBLE (2X): Each cocktail supports an optional Single (1x) / Double (2x price & 2x ounces) toggle plus optional customer liquor brand upgrades (+$1, +$2, +$3, +$5 or custom upcharge) while keeping the Cocktails tab clean with only the main drink buttons.\n- AUTOMATIC MULTI-LIQUOR INVENTORY DEDUCTION: Selling any configured cocktail automatically deducts the exact ounces (1x or 2x for Double) from the exact default or upgraded bottle(s) selected by the customer, updates soldVolumeOunces and openBottleOunces accurately, and prevents duplicate deductions on tab updates.\n- INCLUDES ALL v1.3.167 & v1.3.168 UPGRADES: Live visible Scale Weight display in Open Bottles, Clean Paper-Order-Pad mode, Kitchen/Bar KDS multi-round reliability, categorized Alcohol Inventory, and full Bartender Open/Close Shift workflow with USB Torrey Scale and normalized barcode scanner.",
+  "version": "1.3.170",
+  "latestVersion": "1.3.170",
+  "patchFileName": "patch-1.3.170.zip",
+  "releaseNotes": "Official Master & OTA Release v1.3.170:\n- 100% CLEAN PROFESSIONAL COMANDA FOR OCCUPIED TABLES: Removed the New Round (Clean Pad) box and center instructional text so recalled tables open completely blank and clutter-free while keeping the running bill safely saved in the background (with View Check available inside Options, CHECK, and PAY).\n- REORGANIZED COMANDA ACTION BAR: Moved Edit Item and NO TAX buttons cleanly into the Options modal, grouped Clear and Options neatly together, and moved the To Go button into the freed-up full-height slot right beside them with a clean non-overlapping glow animation so it is always visible and easy to tap.\n- WIDE 24PX TOUCH SCROLLBARS IN BARTENDER DASHBOARD: Applied wide 24px high-contrast gold touch scrollbars and accidental-text-highlight protection to Bartender Dashboard and the Category Picker modal.\n- BARTENDER SHIFT SAVE SHIFT IN / SAVE SHIFT OUT & AUTO-DRAFT: Added live Scale Weight readout and an explicit green SAVE SHIFT IN / SAVE SHIFT OUT button inside the active scanned bottle banner with automatic draft saving so weighed bottles are never lost.\n- EXACT SIGNED BARTENDER CLOSE SHIFT RECONCILIATION (SHORT & OVER/POSITIVE): Upgraded closeBartenderShift to count sold ounces from multi-liquor cocktail recipes and linked alcohol items, and preserve both negative SHORT (-) and positive OVER (+EXTRA) variances with clear audit labels.",
   "mandatory": true,
-  "releaseDate": "2026-12-05T00:50:54.589Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.169/Impossible_POS_Setup_v1.3.169.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.169.zip",
-  "installerSize": 329081329,
-  "patchSize": 52427784
+  "releaseDate": "2026-12-05T02:06:22.107Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.170/Impossible_POS_Setup_v1.3.170.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.170.zip",
+  "installerSize": 329084488,
+  "patchSize": 52428948
 }
