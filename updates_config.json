@@ -1,12 +1,12 @@
 {
-  "version": "1.3.166",
-  "latestVersion": "1.3.166",
-  "patchFileName": "patch-1.3.166.zip",
-  "releaseNotes": "Official Master & OTA Release v1.3.166:\n- FIXED BARTENDER LOGIN MAGNETIC CARD SWIPE CRASH: Fixed undefined emp/cardCode variable bug in processBartenderCardSwipe() so magnetic employee cards (including Track-1/Track-2 swipes) and passcodes log into Bartender Dashboard reliably every time.\n- ENLARGED BARTENDER LOGIN KEYPAD FOR TOUCHSCREENS: Upgraded Bartender Login keypad buttons from 38px to 68px tall (26px bold digits with 12px spacing) to prevent finger mistaps on POS touchscreens.\n- WIDE 24PX TOUCH SCROLLBARS & BIGGER BUTTONS IN ALCOHOL CONTROL: Widened Alcohol catalog and Bottle Details scrollbars to 24px with high-contrast gold thumbs, disabled accidental text highlighting (user-select: none) while dragging/tapping, and enlarged header, category dropdown, and table action buttons.\n- MANUAL ON-SCREEN KEYBOARD IN ALCOHOL CONTROL: Disabled automatic virtual keyboard popup on Save & Next Bottle and field focus inside Alcohol & Bottle Control so barcode scanning is never blocked; added a dedicated Keyboard / Teclado toggle button in the top bar for manual on-demand typing.",
+  "version": "1.3.167",
+  "latestVersion": "1.3.167",
+  "patchFileName": "patch-1.3.167.zip",
+  "releaseNotes": "Official Master & OTA Release v1.3.167:\n- CLEAN PAPER-ORDER-PAD MODE FOR OCCUPIED TABLES: Recalling an occupied table now opens a clean blank order pad (just like a fresh paper ticket) so waitresses see only the new items for the next round while all previously sent items remain safely saved on the running check with a compact Saved Tab banner and View Check button. Tapping Pay or Print Check automatically loads the full combined bill.\n- GUARANTEED KITCHEN KDS & BAR KDS MULTI-ROUND DELIVERY: Fixed cocina.js and kds_bar.js so Round 1 never vanishes when Round 2 is sent, preparing status stays visible on Kitchen KDS, and child round items never duplicate on parent cards.\n- CATEGORIZED ALCOHOL INVENTORY DROPDOWN & GROUPING: Both Manager Alcohol Control and Bartender Shift Inventory now share the identical touch category dropdown (Tequila, Mezcal, Cognac, Whiskey, Bourbon, Scotch, Vodka, Rum, Gin, Brandy, Liqueur, Champagne, Wine, Schnapps, Sake / Soju, Mixers, Beer / Seltzer, Other) with clean category section headers and live bottle counts.\n- FULL BARTENDER SHIFT INVENTORY WORKFLOW (OPEN & CLOSE SHIFT): Starts clean until a category is selected or a bottle is scanned; includes direct USB Torrey Scale Weigh button on every bottle and active scanned bottle banner, bright green SCANNED highlight, duplicate-scan confirmation dialog (Yes Re-Scan / No Keep Previous), mandatory Skip / No Bottle reason modal with preset buttons plus Custom Reason with built-in on-screen alphanumeric keyboard, and a 100% completion gate that lists and filters any missing bottles before opening or closing a shift.\n- SMART NORMALIZED BARCODE SCANNER MATCHING: Fixed barcode lookup in Bartender Shift and Manager Alcohol Control to handle UPC-A vs EAN-13 leading-zero differences, dashes, spaces, and global scanner capture even when the search box is not focused.",
   "mandatory": true,
-  "releaseDate": "2026-12-04T23:38:46.904Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.166/Impossible_POS_Setup_v1.3.166.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.166.zip",
-  "installerSize": 329064238,
-  "patchSize": 52405001
+  "releaseDate": "2026-12-05T00:08:59.440Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.167/Impossible_POS_Setup_v1.3.167.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.167.zip",
+  "installerSize": 329078526,
+  "patchSize": 52418633
 }
