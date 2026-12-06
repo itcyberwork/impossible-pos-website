@@ -1,12 +1,12 @@
 {
-  "version": "1.3.171",
-  "latestVersion": "1.3.171",
-  "patchFileName": "patch-1.3.171.zip",
-  "releaseNotes": "Official Master & OTA Release v1.3.171:\n- ENABLE / DISABLE DELIVERY BUTTON IN ORDER PAD (SETTINGS): Added a dedicated \"Enable Delivery Button in Order Pad\" checkbox inside the Delivery Integration / Developer Portal settings tab, and automatically collapses the empty status channel row when Waitlist, Car Orders, Phone Orders, Online Orders, and Delivery are all disabled.\n- CLEANED IMPOSSIBLE MIRROR & SALES SUB-TABS: Removed duplicate tiny sub-tab pills above the large color-coded category folder cards in both Impossible Mirror and the Sales screen (keeping Back/ALL only when drilled into a folder).\n- FIXED UNASSIGNED PRODUCTS VISIBILITY IN IMPOSSIBLE MIRROR: Products moved to or created in a department with folders (e.g. Liquor) without an assigned sub-tab now always display cleanly below the folder cards instead of disappearing; fixed Mirror Liquor save so Bottle Service is optional (0 = shot only) and never overwrites other liquor products.\n- UNIFIED DELUXE DRINK & LIQUOR ORDERING MODAL (100% VIRGIN STRUCTURE): Upgraded the touch drink ordering modal for BOTH Cocktails and Liquor products with Single (1x), Double (2x), optional Bottle Service, expandable JUICES (Orange, Cranberry, Pineapple, Apple, Grapefruit, Lime, Clamato) and SODAS / MIXERS (Squirt, Sprite, Coca-Cola, Diet Coke, Soda Water, Tonic Water, Ginger Ale, Red Bull +$4.00) pickers, + Lime / + Lemon garnishes, quantity selector, and direct ADD TO ORDER.",
+  "version": "1.3.172",
+  "latestVersion": "1.3.172",
+  "patchFileName": "patch-1.3.172.zip",
+  "releaseNotes": "Official Master & OTA Release v1.3.172:\n- 100% 1:1 IMPOSSIBLE MIRROR & MAIN SALES MENU PARITY: Unified both screens to use the exact same standard product card builder and unassigned-product layout. Products moved into a department with folders (e.g. Liquor) without an assigned sub-tab now render below the folder cards using the exact standard product card style in BOTH Impossible Mirror and the Main Sales Menu, and automatically move inside a matching sub-tab folder once created.\n- INSTANT LIVE SETTINGS SYNC & MULTI-STATION BROADCAST: Saving Configuration now immediately hides or shows Delivery, To Go, Waitlist, Cars, Phone, and Online comanda buttons (and collapses the empty channel bar) without restarting or reloading, removes the legacy Car Orders override, and broadcasts SETTINGS_UPDATED and PRODUCTS_UPDATED over WebSocket to sync all connected registers and waitress tablets live within 1 second.\n- DELUXE DRINK MODAL ENHANCEMENTS (100% VIRGIN ENGINE): Added Coke Zero to SODAS / MIXERS, added a dedicated FRUIT / TWISTS expandable section (Add Lime, Add Lemon, Extra Limes, Orange Slice, Cherry, Olives, Mint, Cucumber, Jalapeno) beside JUICES and SODAS, and placed 1-tap Add Lime / Add Lemon at the top of quick prep notes.\n- 100% VIRGIN DISTRIBUTION GUARANTEE: Stripped all local database files from the installer and OTA packages so every new installation starts completely virgin while existing businesses keep their own local database untouched.",
   "mandatory": true,
-  "releaseDate": "2026-12-06T01:12:14.567Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.171/Impossible_POS_Setup_v1.3.171.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.171.zip",
-  "installerSize": 329073614,
-  "patchSize": 52431712
+  "releaseDate": "2026-12-06T02:22:53.166Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.172/Impossible_POS_Setup_v1.3.172.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.172.zip",
+  "installerSize": 328851743,
+  "patchSize": 52432882
 }
