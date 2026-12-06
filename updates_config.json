@@ -1,12 +1,12 @@
 {
-  "version": "1.3.170",
-  "latestVersion": "1.3.170",
-  "patchFileName": "patch-1.3.170.zip",
-  "releaseNotes": "Official Master & OTA Release v1.3.170:\n- 100% CLEAN PROFESSIONAL COMANDA FOR OCCUPIED TABLES: Removed the New Round (Clean Pad) box and center instructional text so recalled tables open completely blank and clutter-free while keeping the running bill safely saved in the background (with View Check available inside Options, CHECK, and PAY).\n- REORGANIZED COMANDA ACTION BAR: Moved Edit Item and NO TAX buttons cleanly into the Options modal, grouped Clear and Options neatly together, and moved the To Go button into the freed-up full-height slot right beside them with a clean non-overlapping glow animation so it is always visible and easy to tap.\n- WIDE 24PX TOUCH SCROLLBARS IN BARTENDER DASHBOARD: Applied wide 24px high-contrast gold touch scrollbars and accidental-text-highlight protection to Bartender Dashboard and the Category Picker modal.\n- BARTENDER SHIFT SAVE SHIFT IN / SAVE SHIFT OUT & AUTO-DRAFT: Added live Scale Weight readout and an explicit green SAVE SHIFT IN / SAVE SHIFT OUT button inside the active scanned bottle banner with automatic draft saving so weighed bottles are never lost.\n- EXACT SIGNED BARTENDER CLOSE SHIFT RECONCILIATION (SHORT & OVER/POSITIVE): Upgraded closeBartenderShift to count sold ounces from multi-liquor cocktail recipes and linked alcohol items, and preserve both negative SHORT (-) and positive OVER (+EXTRA) variances with clear audit labels.",
+  "version": "1.3.171",
+  "latestVersion": "1.3.171",
+  "patchFileName": "patch-1.3.171.zip",
+  "releaseNotes": "Official Master & OTA Release v1.3.171:\n- ENABLE / DISABLE DELIVERY BUTTON IN ORDER PAD (SETTINGS): Added a dedicated \"Enable Delivery Button in Order Pad\" checkbox inside the Delivery Integration / Developer Portal settings tab, and automatically collapses the empty status channel row when Waitlist, Car Orders, Phone Orders, Online Orders, and Delivery are all disabled.\n- CLEANED IMPOSSIBLE MIRROR & SALES SUB-TABS: Removed duplicate tiny sub-tab pills above the large color-coded category folder cards in both Impossible Mirror and the Sales screen (keeping Back/ALL only when drilled into a folder).\n- FIXED UNASSIGNED PRODUCTS VISIBILITY IN IMPOSSIBLE MIRROR: Products moved to or created in a department with folders (e.g. Liquor) without an assigned sub-tab now always display cleanly below the folder cards instead of disappearing; fixed Mirror Liquor save so Bottle Service is optional (0 = shot only) and never overwrites other liquor products.\n- UNIFIED DELUXE DRINK & LIQUOR ORDERING MODAL (100% VIRGIN STRUCTURE): Upgraded the touch drink ordering modal for BOTH Cocktails and Liquor products with Single (1x), Double (2x), optional Bottle Service, expandable JUICES (Orange, Cranberry, Pineapple, Apple, Grapefruit, Lime, Clamato) and SODAS / MIXERS (Squirt, Sprite, Coca-Cola, Diet Coke, Soda Water, Tonic Water, Ginger Ale, Red Bull +$4.00) pickers, + Lime / + Lemon garnishes, quantity selector, and direct ADD TO ORDER.",
   "mandatory": true,
-  "releaseDate": "2026-12-05T02:06:22.107Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.170/Impossible_POS_Setup_v1.3.170.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.170.zip",
-  "installerSize": 329084488,
-  "patchSize": 52428948
+  "releaseDate": "2026-12-06T01:12:14.567Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.171/Impossible_POS_Setup_v1.3.171.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.171.zip",
+  "installerSize": 329073614,
+  "patchSize": 52431712
 }
