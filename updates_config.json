@@ -1,12 +1,12 @@
 {
-  "version": "1.3.172",
-  "latestVersion": "1.3.172",
-  "patchFileName": "patch-1.3.172.zip",
-  "releaseNotes": "Official Master & OTA Release v1.3.172:\n- 100% 1:1 IMPOSSIBLE MIRROR & MAIN SALES MENU PARITY: Unified both screens to use the exact same standard product card builder and unassigned-product layout. Products moved into a department with folders (e.g. Liquor) without an assigned sub-tab now render below the folder cards using the exact standard product card style in BOTH Impossible Mirror and the Main Sales Menu, and automatically move inside a matching sub-tab folder once created.\n- INSTANT LIVE SETTINGS SYNC & MULTI-STATION BROADCAST: Saving Configuration now immediately hides or shows Delivery, To Go, Waitlist, Cars, Phone, and Online comanda buttons (and collapses the empty channel bar) without restarting or reloading, removes the legacy Car Orders override, and broadcasts SETTINGS_UPDATED and PRODUCTS_UPDATED over WebSocket to sync all connected registers and waitress tablets live within 1 second.\n- DELUXE DRINK MODAL ENHANCEMENTS (100% VIRGIN ENGINE): Added Coke Zero to SODAS / MIXERS, added a dedicated FRUIT / TWISTS expandable section (Add Lime, Add Lemon, Extra Limes, Orange Slice, Cherry, Olives, Mint, Cucumber, Jalapeno) beside JUICES and SODAS, and placed 1-tap Add Lime / Add Lemon at the top of quick prep notes.\n- 100% VIRGIN DISTRIBUTION GUARANTEE: Stripped all local database files from the installer and OTA packages so every new installation starts completely virgin while existing businesses keep their own local database untouched.",
+  "version": "1.3.173",
+  "latestVersion": "1.3.173",
+  "patchFileName": "patch-1.3.173.zip",
+  "releaseNotes": "Official Master & OTA Release v1.3.173:\n- RESTAURANT TABLE QR INSERTS AUTO-LOAD FIX: Opening Options -> Setup -> Restaurant Table QR Inserts (or switching between Floor Plan Editor and QR Cards) now automatically loads all saved tables from the local database immediately, eliminating the false \"No tables configured yet\" screen when a floor plan already exists.\n- SELECTIVE TABLE QR PRINTING FILTER: Added a clean \"Tables to Print (All or Pick Specific)\" filter bar inside Restaurant Table QR Inserts with \"All Tables\", \"Clear Selection\", and 1-tap table pills so businesses can preview and print either all tables or just specific replacement tables (automatically hidden on printed sheets and USB PDFs).\n- OFFICIAL BRAND WEBSITE QR ON LOGIN SCREEN: Added a discreet, 100% offline QR badge in the bottom-left corner of the Biometric Identification / Staff Passcode login screen linking directly to https://impossiblepos.com.\n- 100% VIRGIN DISTRIBUTION GUARANTEE: Zero local database files in Master installer or OTA patch packages.",
   "mandatory": true,
-  "releaseDate": "2026-12-06T02:22:53.166Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.172/Impossible_POS_Setup_v1.3.172.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.172.zip",
-  "installerSize": 328851743,
-  "patchSize": 52432882
+  "releaseDate": "2026-12-06T02:50:14.120Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.173/Impossible_POS_Setup_v1.3.173.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.173.zip",
+  "installerSize": 328863283,
+  "patchSize": 52435267
 }
