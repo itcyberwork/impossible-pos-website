@@ -1,12 +1,12 @@
 {
-  "version": "1.3.173",
-  "latestVersion": "1.3.173",
-  "patchFileName": "patch-1.3.173.zip",
-  "releaseNotes": "Official Master & OTA Release v1.3.173:\n- RESTAURANT TABLE QR INSERTS AUTO-LOAD FIX: Opening Options -> Setup -> Restaurant Table QR Inserts (or switching between Floor Plan Editor and QR Cards) now automatically loads all saved tables from the local database immediately, eliminating the false \"No tables configured yet\" screen when a floor plan already exists.\n- SELECTIVE TABLE QR PRINTING FILTER: Added a clean \"Tables to Print (All or Pick Specific)\" filter bar inside Restaurant Table QR Inserts with \"All Tables\", \"Clear Selection\", and 1-tap table pills so businesses can preview and print either all tables or just specific replacement tables (automatically hidden on printed sheets and USB PDFs).\n- OFFICIAL BRAND WEBSITE QR ON LOGIN SCREEN: Added a discreet, 100% offline QR badge in the bottom-left corner of the Biometric Identification / Staff Passcode login screen linking directly to https://impossiblepos.com.\n- 100% VIRGIN DISTRIBUTION GUARANTEE: Zero local database files in Master installer or OTA patch packages.",
+  "version": "1.3.174",
+  "latestVersion": "1.3.174",
+  "patchFileName": "patch-1.3.174.zip",
+  "releaseNotes": "Official Master & OTA Release v1.3.174:\n- LOGIN SCREEN BRAND QR REFINEMENT: Centered and integrated the official https://impossiblepos.com QR code cleanly inside the Biometric Identification panel right beneath the scan instructions, with compact 56px pixel-sharp rendering (100% opacity, crisp black-on-white contrast, 100% offline) for balanced symmetry across registers and tablets.\n- 100% VIRGIN DISTRIBUTION GUARANTEE: Zero local database files in Master installer or OTA patch packages.",
   "mandatory": true,
-  "releaseDate": "2026-12-06T02:50:14.120Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.173/Impossible_POS_Setup_v1.3.173.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.173.zip",
-  "installerSize": 328863283,
-  "patchSize": 52435267
+  "releaseDate": "2026-12-06T05:52:47.641Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.174/Impossible_POS_Setup_v1.3.174.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.174.zip",
+  "installerSize": 328869673,
+  "patchSize": 52442464
 }
