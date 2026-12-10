@@ -1,0 +1,26 @@
+{
+  "name": "Impossible POS Owner Portal",
+  "short_name": "POS Owner",
+  "description": "Live remote sales, Z-reports, alcohol traffic light control, and multi-location dashboard for Impossible POS business owners.",
+  "id": "/portal.html",
+  "start_url": "/portal.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0a0f",
+  "theme_color": "#0a0a0f",
+  "icons": [
+    {
+      "src": "/logo_clean.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo_clean.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
