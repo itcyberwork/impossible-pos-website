@@ -1,12 +1,12 @@
 {
-  "version": "1.3.193",
-  "latestVersion": "1.3.193",
-  "patchFileName": "patch-1.3.193.zip",
-  "releaseNotes": "Official Master & OTA Release v1.3.193:\n- GLOBAL RESPONSIVE BUTTON MATRIX (ZERO SCROLL ON EVERY MONITOR & TABLET): Main menu products auto-fit 4x7 (up to 28 buttons) and 4x8 (up to 32 buttons) on one single screen with zero vertical scroll across all resolutions worldwide; all secondary menus, modifiers, price groups, drinks, and buckets open full-screen 96vw x 92vh in 5x4 (20 giant touch buttons) with zero scroll.\n- TABLET & DYNAMIC VIEWPORT PROTECTION: Added 100dvh dynamic viewport sizing for Android/iPad browser compatibility and wider middle product columns on narrower 8\"-10\" tablets (<=1120px) without changing desktop monitor layouts.\n- UNIFIED LICENSE BILLING & PRINTABLE INVOICE: Standardized $85.00/mo per POS register, optional Alcohol / Bar Hub ($100.00/mo strictly when enabled), 1st Mobile Waitress Free (+$20/mo each extra, defaulting to 0), and KDS/KOT screens always included free ($0.00).\n- BAR / NIGHTCLUB & UNIVERSAL BUCKET SUITE: Full Universal Bucket engine with Mix & Match flavor prompts, Dual-Bottle barcodes, Bottle-Only & Bucket-Only workflows, per-flavor stock deduction, Bar KDS vertical single-row order feed with auto-reload, and wide touch scrollbars across the POS.\n- 100% VIRGIN DISTRIBUTION GUARANTEE: Zero local database files in Master installer (.exe), Master ZIP, or OTA patch packages.",
+  "version": "1.3.210",
+  "latestVersion": "1.3.210",
+  "patchFileName": "patch-1.3.210.zip",
+  "releaseNotes": "Official Master & OTA Release v1.3.210:\n- BARTENDER PRO & ALCOHOL CONTROL SUITE: Full-screen Open/Close Shift controls, Automatic Scale + Barcode Scanner fast weighing mode, Split Full vs Open Bottle inventory columns, Run-Out enforcement with Scan-to-Add Bottle (Manager/Bartender lock), Bottle Closing Label Printing (Mubin, Zebra, Dymo, Cable thermal label printers), Opening Shift Discrepancy logging, and Traffic-Light Variance Audit (Green/Yellow/Red) with Email/SMS alerts and Live Cloud Owner Portal sync.\n- COCKTAIL RECIPE EDITOR & DUAL KEYBOARD SUPPORT: Replaced native dropdowns with touch-friendly scroll-down search pickers (including All Bottles toggle) and enabled simultaneous physical keyboard and on-screen virtual keyboard editing with live decimal inputs.\n- SELF-HEALING WAITRESS TABLET RECONNECTION: 10-year persistent tablet identity plus 4-layer server auto-reconnection (Device ID, LAN IP, Slot Number, and stale ghost slot reclaim) so waitress tablets never get locked out after reboots or disconnects while enforcing active license limits.\n- NESTED SUB-TABS, SUBNAME & UNIFIED ALCOHOL ORGANIZER: Full folder nesting and editing inside departments, short button display names plus full inventory subnames, Move Existing organizer unifying all 18 Alcohol Control categories and 1-tap bottle import, and 100% clean Soft Drinks and custom departments.\n- PERMANENT 1-TIME BAR & KITCHEN SCREEN PAIRING: Displays remember their station role permanently across reboots, multi-day idle periods, and router IP changes without repeating setup popups.\n- OPTIONAL EMPLOYEE TIME CLOCK & DUAL-MODE ANNKE NVR CCTV OVERLAY: Enable or disable mandatory employee Clock-In/Clock-Out per business profile, configure Annke NVR POS text overlay for both local LAN and Virtual Host cameras, and scan the Owner Portal QR Code for instant cloud dashboard setup.\n- 100% VIRGIN DISTRIBUTION GUARANTEE: Zero local database files in Master installer (.exe), Master ZIP, or OTA patch packages.",
   "mandatory": true,
-  "releaseDate": "2026-12-09T03:14:01.714Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.193/Impossible_POS_Setup_v1.3.193.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.193.zip",
-  "installerSize": 328889478,
-  "patchSize": 52493295
+  "releaseDate": "2026-12-11T03:22:54.469Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.210/Impossible_POS_Setup_v1.3.210.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.210.zip",
+  "installerSize": 328944959,
+  "patchSize": 52565015
 }
