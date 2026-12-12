@@ -983,6 +983,12 @@
             
             <form id="lead-form" onsubmit="handleLeadSubmit(event)" class="space-y-4 text-left">
                 <input type="hidden" id="leadTargetAction" value="windows">
+                <!-- Invisible anti-bot honeypot field (never visible to human visitors) -->
+                <div style="position: absolute; left: -9999px; top: -9999px; width: 1px; height: 1px; overflow: hidden;" aria-hidden="true">
+                    <label for="leadCompanyWebsite">Company Website</label>
+                    <input type="text" id="leadCompanyWebsite" name="company_website" tabindex="-1" autocomplete="off" value="">
+                </div>
+                <div id="leadValidationError" class="hidden p-2.5 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-bold"></div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
@@ -1981,11 +1987,46 @@
         }
 
 // --- Lead Modal Functions ---
+    let leadModalOpenedAt = 0;
+
+    function isInvalidOrFakePhone(phoneStr) {
+        const digits = String(phoneStr || '').replace(/\D/g, '');
+        if (digits.length < 7 || digits.length > 15) return true;
+        if (/^(\d)\1+$/.test(digits)) return true; // 0000000000, 1111111111, etc.
+        if (/^[10]0{6,}$/.test(digits)) return true; // 1000000000, 00000000
+        if (/^(1234567890|0123456789|9876543210|1234567|5555555555)$/.test(digits)) return true;
+        return false;
+    }
+
+    function isKnownBotSpamLead(name, business, email, notes) {
+        const blob = `${name} ${business} ${email} ${notes}`.toLowerCase();
+        const spamPatterns = [
+            'touristshore',
+            'travel catalogue',
+            'travel catalog',
+            'just write "yes"',
+            'just write \'yes\'',
+            'seo services',
+            'buy backlinks',
+            'guest post',
+            'casino link',
+            'crypto recovery',
+            'whatsapp bulk'
+        ];
+        return spamPatterns.some(p => blob.includes(p));
+    }
+
     function openLeadModal(target) {
         const modal = document.getElementById('lead-modal');
         const targetInput = document.getElementById('leadTargetAction');
         const form = document.getElementById('lead-form');
         const success = document.getElementById('lead-success');
+        const errBox = document.getElementById('leadValidationError');
+        const hp = document.getElementById('leadCompanyWebsite');
+
+        leadModalOpenedAt = Date.now();
+        if (errBox) { errBox.innerText = ''; errBox.classList.add('hidden'); }
+        if (hp) hp.value = '';
 
         form.classList.remove('hidden');
         success.classList.add('hidden');
@@ -2057,6 +2098,30 @@
         const source = document.getElementById('leadSource').value;
         const terminals = document.getElementById('leadTerminals').value;
         const notes = document.getElementById('leadNotes').value.trim();
+        const honeypotVal = (document.getElementById('leadCompanyWebsite')?.value || '').trim();
+        const errBox = document.getElementById('leadValidationError');
+        if (errBox) { errBox.innerText = ''; errBox.classList.add('hidden'); }
+
+        // Silent Anti-Bot Layer 1 & 2: Honeypot field filled, instant bot submit (<1.8s), or known spam campaign
+        const elapsedMs = leadModalOpenedAt ? (Date.now() - leadModalOpenedAt) : 5000;
+        if (honeypotVal.length > 0 || elapsedMs < 1800 || isKnownBotSpamLead(name, business, email, notes)) {
+            console.warn('[ANTI-SPAM] Automated spam submission silently blocked.');
+            closeLeadModal();
+            return;
+        }
+
+        // Layer 3: Reject fake phone numbers (e.g. 1000000000, 0000000000, 1234567890) with clear message for real users
+        if (isInvalidOrFakePhone(phone)) {
+            if (errBox) {
+                errBox.innerText = currentLang === 'es'
+                    ? 'Por favor ingresa un numero de telefono real (minimo 7 digitos validos) para continuar.'
+                    : 'Please enter a valid business phone number (at least 7 real digits) to continue.';
+                errBox.classList.remove('hidden');
+            }
+            const phoneInp = document.getElementById('leadPhone');
+            if (phoneInp) phoneInp.focus();
+            return;
+        }
 
         const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
         const deviceType = isMobile ? 'Celular / Tablet' : 'Computadora (PC / Mac)';
@@ -2103,7 +2168,8 @@ ${notes ? notes : 'Ninguno especificado.'}
                 email,
                 terminals: terminals || '1',
                 source,
-                notes
+                notes,
+                company_website: honeypotVal
             })
         })
         
