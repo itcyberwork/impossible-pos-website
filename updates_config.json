@@ -1,12 +1,12 @@
 {
-  "version": "1.3.259",
-  "latestVersion": "1.3.259",
-  "patchFileName": "patch-1.3.259.zip",
-  "releaseNotes": "Official Master & OTA Release v1.3.259 - Market-Ready QA Certification (1,250 Transactions Verified):\n- CUSTOMER SELF-ORDERING KIOSK SUITE: Full Portrait Customer Kiosk with native Windows .exe launcher (borderless full-cover mode), Safe-Area Margin Calibration (F8 or 5 taps), 1:1 Cashier POS Custom Cake & Wedding/Quinceanera forms, giant touchscreen Calendar and Time Pickers, direct phone-to-kiosk Cake Photo Upload with instant green PHOTO RECEIVED ON KIOSK preview banner, clear Cost and Payment at Counter flow, Digital Receipt QR with scannable barcode, and server-side anti-tamper price protection.\n- CASHIER POS & MANAGER PRO UPGRADES: 7-Button Comanda Action Rail (Modify, Reorder Round, Transfer Item, Line Discount with mandatory reason and audit log, Change Quantity, Delete, Show Menu), clean empty touch numpads across the entire POS so digits never append onto prefilled numbers, Manager Tab Q. Discounts, Tab P. Discounts Audit Log, and Tab R. Reset Tickets to #1 with instant live KDS refresh.\n- TAX COMPLIANCE & ACCOUNTING ACCURACY: Per-department TAX ON / NO TAX (0%) toggle, manual single-order Tax Exempt toggle, optional Tax Included in Price mode, and verified exact tax accounting on tax-exempt items paid by credit card (+3% fee) or tip.\n- SECURITY & ANTI-CLONING HARDENING: Proprietary client JS obfuscation on distributed binaries, strict CORS and security headers, and server-side price enforcement.\n- 1,250-TRANSACTION MULTI-BUSINESS QA CERTIFICATION: Passed 1,250/1,250 real transactions across 5 business profiles (Bakery/Restaurant/Store 3-in-1, Nightclub, Taco Truck, Sit-Down Restaurant, and Bar/Cantina) plus 8/8 live UI sections with 0 errors.\n- 100% VIRGIN DISTRIBUTION GUARANTEE: Zero local database files or customer data in Master installer (.exe), Master ZIP, or OTA patch packages.",
+  "version": "1.3.260",
+  "latestVersion": "1.3.260",
+  "patchFileName": "patch-1.3.260.zip",
+  "releaseNotes": "Official Master & OTA Release v1.3.260 - Universal +CUSTOM Item Button & Market-Ready Certification:\n- BRIGHT YELLOW +CUSTOM BUTTON NEXT TO SEARCH BAR: Instant 1-tap access on the main POS screen across every business type (Bakery, Restaurant, Store, Taco Truck, Bar, and Nightclub).\n- SMART 2-STEP +CUSTOM ITEM WORKFLOW: Step 1 enters Item Name, Optional Description/Special Instructions (integrated touch QWERTY + physical keyboard), Price (empty touch numpad + physical keyboard), Quantity, and 1-tap TAX ON / NO TAX (0%) toggle. Step 2 automatically detects ONLY the real KDS displays and printers configured for that specific business; tap a station to send it there, or leave unselected to ring at the register only.\n- CLEANER TOP HEADER BAR: Removed the unnecessary Cloud status button from the top bar while keeping active Cashier visibility intact.\n- FULL MARKET-READY QA CERTIFICATION: Verified 1,250/1,250 real transactions across 5 business profiles plus 26/26 live UI screen checks (including Customer Kiosk, Direct Phone Photo Upload, Special Orders Calendar, Tax Compliance, Empty Numpads, Discounts Audit, and Reset Tickets) with 0 errors.\n- 100% VIRGIN DISTRIBUTION GUARANTEE: Zero local database files or customer data in Master installer (.exe), Master ZIP, or OTA patch packages.",
   "mandatory": true,
-  "releaseDate": "2026-12-15T21:43:33.949Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.259/Impossible_POS_Setup_v1.3.259.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.259.zip",
-  "installerSize": 181346012,
-  "patchSize": 53309791
+  "releaseDate": "2026-12-15T22:18:36.159Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.260/Impossible_POS_Setup_v1.3.260.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.260.zip",
+  "installerSize": 181362367,
+  "patchSize": 53313830
 }
