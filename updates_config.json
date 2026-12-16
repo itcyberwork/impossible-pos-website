@@ -1,12 +1,12 @@
 {
-  "version": "1.3.260",
-  "latestVersion": "1.3.260",
-  "patchFileName": "patch-1.3.260.zip",
-  "releaseNotes": "Official Master & OTA Release v1.3.260 - Universal +CUSTOM Item Button & Market-Ready Certification:\n- BRIGHT YELLOW +CUSTOM BUTTON NEXT TO SEARCH BAR: Instant 1-tap access on the main POS screen across every business type (Bakery, Restaurant, Store, Taco Truck, Bar, and Nightclub).\n- SMART 2-STEP +CUSTOM ITEM WORKFLOW: Step 1 enters Item Name, Optional Description/Special Instructions (integrated touch QWERTY + physical keyboard), Price (empty touch numpad + physical keyboard), Quantity, and 1-tap TAX ON / NO TAX (0%) toggle. Step 2 automatically detects ONLY the real KDS displays and printers configured for that specific business; tap a station to send it there, or leave unselected to ring at the register only.\n- CLEANER TOP HEADER BAR: Removed the unnecessary Cloud status button from the top bar while keeping active Cashier visibility intact.\n- FULL MARKET-READY QA CERTIFICATION: Verified 1,250/1,250 real transactions across 5 business profiles plus 26/26 live UI screen checks (including Customer Kiosk, Direct Phone Photo Upload, Special Orders Calendar, Tax Compliance, Empty Numpads, Discounts Audit, and Reset Tickets) with 0 errors.\n- 100% VIRGIN DISTRIBUTION GUARANTEE: Zero local database files or customer data in Master installer (.exe), Master ZIP, or OTA patch packages.",
+  "version": "1.3.274",
+  "latestVersion": "1.3.274",
+  "patchFileName": "patch-1.3.274.zip",
+  "releaseNotes": "Official Master & OTA Release v1.3.274 - Permanent Cloud Lobby TV Link, Global Zero-Leak Logo Purge, Wide Close Shift & Local USB Printing, Smart Multi-Item Modifiers & Touchscreen Security Hub:\n- PERMANENT CLOUD LOBBY TV LINK (NEVER CHANGES ON REBOOT): Every POS server automatically registers its live tunnel with a permanent cloud Lobby TV URL in Setup -> Customer Screen & QR (paste once in AbleSign or any Smart TV and it auto-reconnects forever).\n- GLOBAL ZERO-LEAK LOGO GUARANTEE: Removed all legacy template logos from Master, Client Release, and server.js; every installation prints strictly its own uploaded business logo.\n- WIDE CLOSE SHIFT & LOCAL USB SHIFT REPORT PRINTING: Enlarged Close Shift denomination inputs and keypad, widened Shift Report modal, wired direct local USB 80mm thermal printing with exact 7.5mm left-margin alignment.\n- SMART APPLY-TO-REMAINING MODIFIERS: Only fills empty/unselected items in multi-quantity orders without overwriting items already chosen, with enlarged touch button.\n- SECURITY HUB & TOUCHSCREEN KEYBOARD: Styled all interactive toggle switches with green ON indicator, enabled full QWERTY + multi-dot + Shift symbols keyboard on all Security/NVR inputs, single clean scrollbar, and lowered Annke/Hikvision camera overlay below the timestamp.\n- KITCHEN KDS READABLE FONTS & MANDATORY TO GO CUSTOMER NAME: Preserved 13px-15px kitchen display readability and mandatory customer name on To Go orders.\n- 100% VIRGIN DISTRIBUTION GUARANTEE: Zero local database files or customer data in Master installer (.exe), Master ZIP, or OTA patch.",
   "mandatory": true,
-  "releaseDate": "2026-12-15T22:18:36.159Z",
-  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.260/Impossible_POS_Setup_v1.3.260.exe",
-  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.260.zip",
-  "installerSize": 181362367,
-  "patchSize": 53313830
+  "releaseDate": "2026-12-16T04:52:53.466Z",
+  "downloadUrl": "https://github.com/itcyberwork/impossible-pos-website/releases/download/v1.3.274/Impossible_POS_Setup_v1.3.274.exe",
+  "patchUrl": "https://impossible-pos-licenses.onrender.com/api/updates/download/patch-1.3.274.zip",
+  "installerSize": 180929837,
+  "patchSize": 53315412
 }
