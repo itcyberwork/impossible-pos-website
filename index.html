@@ -579,7 +579,7 @@
                                 <span data-i18n="price_tab_6m">6 Mos</span> <span class="text-[9px] bg-emerald-500/20 text-emerald-400 px-1 py-0.5 rounded font-extrabold ml-0.5" data-i18n="price_pill_1free">1 Free</span>
                             </button>
                             <button type="button" onclick="selectPricingPeriod('yearly')" id="btnPlanYearly" class="flex-1 py-2 px-2 text-xs font-bold rounded-xl transition-all text-slate-400 hover:text-white relative">
-                                <span data-i18n="price_tab_1y">1 Year</span> <span class="text-[9px] bg-amber-500/20 text-amber-400 px-1 py-0.5 rounded font-extrabold ml-0.5" data-i18n="price_pill_3free">3 Free</span>
+                                <span data-i18n="price_tab_1y">1 Year</span> <span class="text-[9px] bg-amber-500/20 text-amber-400 px-1 py-0.5 rounded font-extrabold ml-0.5" data-i18n="price_pill_3free">2 Free</span>
                             </button>
                         </div>
 
@@ -647,7 +647,7 @@
                                 <span data-i18n="price_tab_6m">6 Mos</span> <span class="text-[9px] bg-emerald-500/20 text-emerald-400 px-1 py-0.5 rounded font-extrabold ml-0.5" data-i18n="price_pill_1free">1 Free</span>
                             </button>
                             <button type="button" onclick="selectBarPricingPeriod('yearly')" id="btnBarPlanYearly" class="flex-1 py-2 px-2 text-xs font-bold rounded-xl transition-all text-slate-400 hover:text-white relative">
-                                <span data-i18n="price_tab_1y">1 Year</span> <span class="text-[9px] bg-amber-500/20 text-amber-400 px-1 py-0.5 rounded font-extrabold ml-0.5" data-i18n="price_pill_3free">3 Free</span>
+                                <span data-i18n="price_tab_1y">1 Year</span> <span class="text-[9px] bg-amber-500/20 text-amber-400 px-1 py-0.5 rounded font-extrabold ml-0.5" data-i18n="price_pill_3free">2 Free</span>
                             </button>
                         </div>
 
@@ -891,7 +891,7 @@
                 </button>
                 <button type="button" onclick="selectModalZellePlan('yearly')" id="modalZelleBtn3" class="flex-1 py-2 rounded-xl text-slate-400 hover:text-white transition-all">
                     1 Year<br><span class="text-sm font-extrabold" id="modalZelleBtn3Val">$765</span>
-                    <span class="block text-[9px] text-amber-400 font-extrabold">(3 Free)</span>
+                    <span class="block text-[9px] text-amber-400 font-extrabold">(2 Free)</span>
                 </button>
             </div>
 
@@ -1410,7 +1410,7 @@
             price_tab_6m: "6 Mos",
             price_tab_1y: "1 Year",
             price_pill_1free: "1 Free",
-            price_pill_3free: "3 Free",
+            price_pill_3free: "2 Free",
             price_zelle_btn: "Pay / Renew with Zelle QR",
             price_bar_zelle_btn: "Pay Bar Hub with Zelle QR",
             price_add_item4: "Custom Cocktail Recipes & Wine Cellar Tracking",
@@ -1731,7 +1731,7 @@
             price_tab_6m: "6 Meses",
             price_tab_1y: "1 Año",
             price_pill_1free: "1 Gratis",
-            price_pill_3free: "3 Gratis",
+            price_pill_3free: "2 Gratis",
             price_zelle_btn: "Pagar / Renovar con QR de Zelle",
             price_bar_zelle_btn: "Pagar Bar Hub con QR de Zelle",
             price_add_item4: "Recetas de Cócteles y Control de Bodega de Vinos",
@@ -2492,8 +2492,8 @@ ${notes ? notes : 'Ninguno especificado.'}
                 addChatMessage('bot', ans);
             } else if (lower.includes('price') || lower.includes('cost') || lower.includes('cuanto') || lower.includes('precio') || lower.includes('85') || lower.includes('plan') || lower.includes('zelle')) {
                 const ans = currentLang === 'es'
-                    ? `<strong>Planes de Licencia Transparentes:</strong><br>• <strong>Cajas Windows:</strong> $85 USD/mes cada una ($90.10 en MI).<br>• <strong>Módulo Premium Bar Hub (Alcohol):</strong> $100 USD/mes ($106 en MI).<br>• <strong>Móviles Sunmi:</strong> 1ra GRATIS incluida + $20 USD/mes por cada móvil adicional.<br>• <strong>Prueba Gratis:</strong> 30 días completos con todas las estaciones activas.<br>• <strong>Descuentos por Plazo:</strong><br>• <strong>6 Meses:</strong> $425 USD ($450.50 en MI) — <em>¡Pagas 5 meses, 1 Mes GRATIS! (Ahorras $85)</em>.<br>• <strong>1 Año:</strong> $765 USD ($810.90 en MI) — <em>¡Pagas 9 meses, 3 Meses GRATIS! (Ahorras $255)</em>.<br><br>• Pantallas de cocina (KDS) ilimitadas 100% GRATIS.<br>• Activación inmediata con Zelle a <strong>IT CYBER WORK L.L.C</strong>.<br><button type="button" onclick="openZelleModal()" class="text-brand-600 font-bold underline cursor-pointer mt-1 inline-block">Ver código QR de Zelle y Pagar</button>`
-                    : `<strong>Clear License Plans & Pricing:</strong><br>• <strong>Windows Registers:</strong> $85 USD/mo each ($90.10 in MI).<br>• <strong>Premium Bar Hub Addon (Alcohol):</strong> $100 USD/mo ($106 in MI).<br>• <strong>Mobile Sunmis:</strong> 1st Device FREE + $20 USD/mo per additional handheld.<br>• <strong>Free Trial:</strong> 30 full days with all stations active.<br>• <strong>Multi-Month Discounts:</strong><br>• <strong>6 Months:</strong> $425 USD ($450.50 in MI) — <em>Pay 5 months, 1 Month FREE! (Save $85)</em>.<br>• <strong>1 Year:</strong> $765 USD ($810.90 in MI) — <em>Pay 9 months, 3 Months FREE! (Save $255)</em>.<br><br>• Unlimited Kitchen Displays (KDS) are 100% FREE.<br>• <strong>Bar Hub (Wine/Liquor Addon):</strong> $100/mo ($106 MI) | 6 Mos: $500 ($530 MI) | 1 Year: $900 ($954 MI).<br>• Instant activation with Zelle to <strong>IT CYBER WORK L.L.C</strong>.<br><button type="button" onclick="openZelleModal()" class="text-brand-600 font-bold underline cursor-pointer mt-1 inline-block">View Zelle QR Code to Pay or Renew</button>`;
+                    ? `<strong>Planes de Licencia Transparentes:</strong><br>• <strong>Cajas Windows:</strong> $85 USD/mes cada una ($90.10 en MI).<br>• <strong>Módulo Premium Bar Hub (Alcohol):</strong> $100 USD/mes ($106 en MI).<br>• <strong>Móviles Sunmi:</strong> 1ra GRATIS incluida + $20 USD/mes por cada móvil adicional.<br>• <strong>Prueba Gratis:</strong> 30 días completos con todas las estaciones activas.<br>• <strong>Descuentos por Plazo:</strong><br>• <strong>6 Meses:</strong> $425 USD ($450.50 en MI) — <em>¡Pagas 5 meses, 1 Mes GRATIS! (Ahorras $85)</em>.<br>• <strong>1 Año:</strong> $850 USD ($901.00 en MI) — <em>¡Pagas 10 meses, 2 Meses GRATIS! (Ahorras $170)</em>.<br><br>• Pantallas de cocina (KDS) ilimitadas 100% GRATIS.<br>• Activación inmediata con Zelle a <strong>IT CYBER WORK L.L.C</strong>.<br><button type="button" onclick="openZelleModal()" class="text-brand-600 font-bold underline cursor-pointer mt-1 inline-block">Ver código QR de Zelle y Pagar</button>`
+                    : `<strong>Clear License Plans & Pricing:</strong><br>• <strong>Windows Registers:</strong> $85 USD/mo each ($90.10 in MI).<br>• <strong>Premium Bar Hub Addon (Alcohol):</strong> $100 USD/mo ($106 in MI).<br>• <strong>Mobile Sunmis:</strong> 1st Device FREE + $20 USD/mo per additional handheld.<br>• <strong>Free Trial:</strong> 30 full days with all stations active.<br>• <strong>Multi-Month Discounts:</strong><br>• <strong>6 Months:</strong> $425 USD ($450.50 in MI) — <em>Pay 5 months, 1 Month FREE! (Save $85)</em>.<br>• <strong>1 Year:</strong> $850 USD ($901.00 in MI) — <em>Pay 10 months, 2 Months FREE! (Save $170)</em>.<br><br>• Unlimited Kitchen Displays (KDS) are 100% FREE.<br>• <strong>Bar Hub (Wine/Liquor Addon):</strong> $100/mo ($106 MI) | 6 Mos: $500 ($530 MI) | 1 Year: $1,000 ($1,060 MI).<br>• Instant activation with Zelle to <strong>IT CYBER WORK L.L.C</strong>.<br><button type="button" onclick="openZelleModal()" class="text-brand-600 font-bold underline cursor-pointer mt-1 inline-block">View Zelle QR Code to Pay or Renew</button>`;
                 addChatMessage('bot', ans);
             } else if (lower.includes('scale') || lower.includes('bascula') || lower.includes('báscula') || lower.includes('pesar') || lower.includes('peso') || lower.includes('weigh') || lower.includes('libra') || lower.includes('kilo') || lower.includes('toledo') || lower.includes('cas') || lower.includes('dymo') || lower.includes('fairbanks') || lower.includes('granel')) {
                 const ans = currentLang === 'es'
@@ -2659,10 +2659,10 @@ ${notes ? notes : 'Ninguno especificado.'}
             if (savingsBadge) savingsBadge.classList.remove('hidden');
         } else if (period === 'yearly') {
             if (btn3) { btn3.classList.add('bg-brand-500', 'text-white', 'shadow'); btn3.classList.remove('text-slate-400'); }
-            if (display) display.innerText = '$765';
-            if (periodLbl) periodLbl.innerText = isEs ? '/ 1 año (~$63.75/mes)' : '/ 1 year (~$63.75/mo)';
-            if (miVal) miVal.innerText = '$810.90 USD';
-            if (savingsText) savingsText.innerText = isEs ? '¡Pagas 9 meses, 3 Meses GRATIS! Ahorras $255.00' : 'Pay 9 months, 3 Months FREE! Save $255.00';
+            if (display) display.innerText = '$850';
+            if (periodLbl) periodLbl.innerText = isEs ? '/ 1 año (~$70.83/mes)' : '/ 1 year (~$70.83/mo)';
+            if (miVal) miVal.innerText = '$901.00 USD';
+            if (savingsText) savingsText.innerText = isEs ? '¡Pagas 10 meses, 2 Meses GRATIS! Ahorras $170.00' : 'Pay 10 months, 2 Months FREE! Save $170.00';
             if (savingsBadge) savingsBadge.classList.remove('hidden');
         }
     }
@@ -2701,10 +2701,10 @@ ${notes ? notes : 'Ninguno especificado.'}
             if (savingsBadge) savingsBadge.classList.remove('hidden');
         } else if (period === 'yearly') {
             if (btn3) { btn3.classList.add('bg-amber-500', 'text-black', 'shadow'); btn3.classList.remove('text-slate-400'); }
-            if (display) display.innerText = '$900';
-            if (periodLbl) periodLbl.innerText = isEs ? '/ 1 año (~$75.00/mes)' : '/ 1 year (~$75.00/mo)';
-            if (miVal) miVal.innerText = '$954.00 USD';
-            if (savingsText) savingsText.innerText = isEs ? '¡Pagas 9 meses, 3 Meses GRATIS! Ahorras $300.00' : 'Pay 9 months, 3 Months FREE! Save $300.00';
+            if (display) display.innerText = '$1,000';
+            if (periodLbl) periodLbl.innerText = isEs ? '/ 1 año (~$83.33/mes)' : '/ 1 year (~$83.33/mo)';
+            if (miVal) miVal.innerText = '$1,060.00 USD';
+            if (savingsText) savingsText.innerText = isEs ? '¡Pagas 10 meses, 2 Meses GRATIS! Ahorras $200.00' : 'Pay 10 months, 2 Months FREE! Save $200.00';
             if (savingsBadge) savingsBadge.classList.remove('hidden');
         }
     }
@@ -2774,7 +2774,7 @@ ${notes ? notes : 'Ninguno especificado.'}
 
         if (p1Val) p1Val.innerText = isBar ? '$100' : '$85';
         if (p2Val) p2Val.innerText = isBar ? '$500' : '$425';
-        if (p3Val) p3Val.innerText = isBar ? '$900' : '$765';
+        if (p3Val) p3Val.innerText = isBar ? '$1,000' : '$850';
 
         let planNameText = '';
         let amountRegularText = '';
@@ -2804,14 +2804,14 @@ ${notes ? notes : 'Ninguno especificado.'}
         } else if (plan === 'yearly') {
             if (b3) { b3.classList.add(...activeClass); b3.classList.remove('text-slate-400'); }
             planNameText = isBar
-                ? (isEs ? 'Bar Hub: Plan 1 Año (3 Meses Gratis)' : 'Bar Hub: 1 Year Plan (3 Mos Free)')
-                : (isEs ? 'Core POS: Plan 1 Año (3 Meses Gratis)' : 'Core POS: 1 Year Plan (3 Mos Free)');
-            amountRegularText = isBar ? '$900.00 USD' : '$765.00 USD';
-            amountMiText = isBar ? '$954.00 USD' : '$810.90 USD';
+                ? (isEs ? 'Bar Hub: Plan 1 Año (2 Meses Gratis)' : 'Bar Hub: 1 Year Plan (2 Mos Free)')
+                : (isEs ? 'Core POS: Plan 1 Año (2 Meses Gratis)' : 'Core POS: 1 Year Plan (2 Mos Free)');
+            amountRegularText = isBar ? '$1,000.00 USD' : '$850.00 USD';
+            amountMiText = isBar ? '$1,060.00 USD' : '$901.00 USD';
             if (savingsText) {
                 savingsText.innerText = isBar
-                    ? (isEs ? 'Incluye 3 meses gratis (Ahorras $300.00)' : 'Includes 3 months free (Save $300.00)')
-                    : (isEs ? 'Incluye 3 meses gratis (Ahorras $255.00)' : 'Includes 3 months free (Save $255.00)');
+                    ? (isEs ? 'Incluye 2 meses gratis (Ahorras $200.00)' : 'Includes 2 months free (Save $200.00)')
+                    : (isEs ? 'Incluye 2 meses gratis (Ahorras $170.00)' : 'Includes 2 months free (Save $170.00)');
             }
             if (savings) savings.classList.remove('hidden');
         }
